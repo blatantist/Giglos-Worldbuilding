@@ -1,17 +1,22 @@
 # Body and Growth
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat M transcript, 2026-11-04; Chat N transcript, 2026-11-07
-> Raw: [Giglos Wiki Source § Giglian biology](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Giglian%20biology); [Chat A transcript](../../raw/chats/2026-09-23-chat-A.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md)
-> Updated: 2026-11-07
+> Sources: Giglos Wiki Source, 2026-10-29; Chat M transcript, 2026-11-04; Chat N transcript, 2026-11-07; Chat P transcript, 2026-11-12; Chat Q (DeepSeek) transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § Giglian biology](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Giglian%20biology); [Chat A transcript](../../raw/chats/2026-09-23-chat-A.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md); [Chat Q transcript](../../raw/chats/2026-11-12-chat-Q.md)
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
 
 Giglians are [distributed, slime-mold-like organisms whose growth is consciously steered by bioelectric signals](#^core). The body is [frame plus foam](#^frame-foam), [growth control is a trained, inherited skill](#^growth-skill), and they [never die of old age](#^senescence). Circulation runs through the foam ([organs ^foam-circulation](organs.md#^foam-circulation)), which resolved tension T2; the base form (T7) is still a recorded tension. Giglians [grow if they eat enough](#^eat-grow) and [only balloon in mass when inactive](#^balloon); [body mass is their breath tank](organs.md#^tank-mass).
 
+Chat P reworked the base biology: a Giglian is [one syncytial cell with several specialized genomes](syncytium-and-nuclei.md#^syncytium), so the "cells share one genome" line is outdated. There is [no central brain](#^no-central-brain): the whole distributed network is the brain. Growth speed now comes from a [perceptual clock](time-perception.md#^clock) rather than a "fictionally sped up" handwave, and [growth happens at night](#^night-growth).
+
 ## Canon
 
 - Giglians are distributed, slime-mold-like organisms whose cells share one genome and whose growth is consciously steered by bioelectric signals, inspired by Michael Levin's bioelectricity research. [Z] (A) ^core
+
+> **Status: Outdated (2026-11-15)**
+> Zach, chat P (P28): "cells share one genome" is outdated; Giglians are now unicellular, a syncytium with different genomes specialized for different purposes ([syncytium ^multi-genome](syncytium-and-nuclei.md#^multi-genome)). The bioelectric, consciously steered growth stands.
 
 ### Body plan and tissue
 
@@ -20,6 +25,10 @@ Giglians are [distributed, slime-mold-like organisms whose growth is consciously
 - Hybrid body: cartilaginous structural ("frame") tissue plus foamy tissue that acts roughly as muscle. Giglians do not really have muscles. [Z] (D) ^frame-foam
 - Cells have no normal cell wall. [Z] (D)
 - Neural substrate is distributed in nerve-like cells throughout the body. [Z] (A)
+
+> **Status: Outdated (2026-11-15)**
+> Chat P: the "nerve-like cells" wording predates the syncytium (P24, P28); the distributed network itself stands ([^no-central-brain](#^no-central-brain)).
+
 - Skill ("muscle memory") lives in localized neural substrate in the tissue; a pianist's arm holds substrate trained for playing. [Z] (D)
 - No veins or bloodflow, which makes them G-force resistant. [Z] (A)
 
@@ -34,9 +43,20 @@ Giglians are [distributed, slime-mold-like organisms whose growth is consciously
 
 - Not senescent. They can die (attack, bleeding out, starvation, dissolution), but never of old age. [Z] (C) ^senescence
 
+### Neural network (P22)
+
+- There is no central brain: the entire distributed network is the "central" brain. [Z] (P) ^no-central-brain
+- The network's nodes are spaced further apart than neurons, at mm scale, which along with other factors fits the perceptual timescale F. [Z] (P)
+- Some areas of the network are more specialized for higher-level cognition and memory, but not as a central processing hub: it is a hierarchical decision network that starts at high-level planning and goals and ends at the lowest level, action signals. [Z] (P)
+  - Same shape as the agents' memory hierarchy in [GOAP architecture](../agents/goap-architecture.md) (Claude, P23; cross-link only).
+
 ### Growth and shape
 
 - Cells with identical genome can be induced to grow different parts by electrical signal; Giglians control those signals consciously, fictionally sped up so they can grow arms at will. [Z] (A)
+
+> **Status: Outdated (2026-11-15)**
+> Chat P: "identical genome" is superseded by the multi-genome syncytium (P28), and "fictionally sped up" by the perceptual clock, F = 18 (P4, P14; [time perception](time-perception.md#^clock)). Conscious bioelectric control of growth stands.
+
 - Growth control is a trained skill, like fine motor skill. With no childhood, it is inherited from whichever ancestor in the split lineage learned it (walking, squishing through gaps, stretching an arm to a shelf). [Z] (A) ^growth-skill
 - Different control specializations (growth, density or rheology shifting, etc.) are like human skills (singing, running, lifting) that each person takes interest in and practices. [Z] (A)
 - Deformation conserves mass. A well-trained Giglian can aerate (whip cytoplasm into foam) to increase volume at constant mass; "aeration, not inflation". [Z] (A)
@@ -44,6 +64,7 @@ Giglians are [distributed, slime-mold-like organisms whose growth is consciously
 - The frame is grown like arms are: a hip-like or thorax-like area can be shaped by attention; whether a species can grow a "pelvis" at all is genetic. The genome is the plan, intentional changes are possible (the bird analog's hand-shaped wings). [Z] (D)
 - Frog-eyes-on-butt precedent: a Giglian could grow an arm on its back. [Z] (D)
 - Homeostatic growth runs subconsciously for the whole body; changing shape is intentional. [Z] (D)
+- You'd definitely grow at night. [Z] (P) ^night-growth
 
 ### Size and mass (N14, N26)
 
@@ -77,6 +98,7 @@ Giglians are [distributed, slime-mold-like organisms whose growth is consciously
 ## Tentative
 
 - Zach was unsure how "ungrowing" a developed part (hand, eye) would work, and floated cutting the part off (perhaps blocking nerves and shutting off flow) and regrowing. [Z?] (A)
+- For normal growth, you could fully regrow an amputated arm while asleep. [Z?] (P)
 
 ## Unconfirmed
 
@@ -94,13 +116,25 @@ Giglians are [distributed, slime-mold-like organisms whose growth is consciously
 - "No veins" still holds, since the channels are foam, not vessels; G-force resistance survives if what moves is mostly gas, and weakens if a liquid carrier also circulates. [C] (N)
 - Bleeding: a wound vents pressure and leaks cytoplasm, closer to a punctured tire than a cut artery; with the Plateau-border network, a wound drains the borders and liquid weeps out of the foam. [C] (N)
 
+### From chat P (Claude)
+
+- Awake, growth is intentional shaping from tissue you already have (a hand in about 10 minutes); asleep, the subconscious set point rebuilds bulk mass at full power. [C] (P)
+- A regrown arm costs food: deformation conserves mass, so it comes out of body mass or a big meal before bed, and you wake up a bit smaller or hungry. [C] (P)
+- Regrown tissue comes back untrained, so skill lost with it stays lost. [C] (P)
+- Flow-shaping only stretches the gel network, so local skill survives; differentiation rebuilds it and might cost skill, like the split costing the tailor their sewing skill. [C] (P)
+- At mm spacing a 60 kg Giglian has at most tens of millions of nodes, against a human brain's 86 billion neurons, so each node computes roughly like a cortical column, a sub-mm unit with thousands of neurons. [C] (P)
+- Splitting halves the nodes, matching the loss of about half the memories and skill; growing adds nodes, so a large, well-fed Giglian has a bigger mind. [C] (P)
+
 ## Open questions
 
 - Does a long-held body form become the new default set point? [OPEN] (D)
+- Do deep reshapes that rebuild the gel network cost local skill? [OPEN] (P)
+- Sleep regrowth restores the set point: if someone holds wings for weeks and then loses one, does the night rebuild a wing or an arm? [OPEN] (P)
 
 ## History
 
 - Whole body made of mycelium-like webbing [X] (C). Replaced by: smooth, Jake-like bulk-flow growth; webbing only for wound healing.
+- DeepSeek's central "will": a brain or central ganglion sets high-level intent and local ganglia execute it, later a central integration hub above regional clusters. [X] (Q) (was [C]) Replaced by: no central brain; the whole network is the brain ([^no-central-brain](#^no-central-brain), P22).
 
 ## See Also
 
@@ -110,3 +144,6 @@ Giglians are [distributed, slime-mold-like organisms whose growth is consciously
 - [Medicine and drugs](../society/medicine-and-drugs.md)
 - [Ecology and evolution](../world/ecology-and-evolution.md)
 - [Phonology](../language/phonology.md)
+- [Time perception](time-perception.md)
+- [Syncytium and nuclei](syncytium-and-nuclei.md)
+- [GOAP architecture](../agents/goap-architecture.md)

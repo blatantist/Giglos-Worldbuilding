@@ -1,8 +1,8 @@
 # Resistance and Routes to Power
 
-> Sources: Giglos Wiki Source, 2026-10-29
-> Raw: [Giglos Wiki Source § Resistance and routes to power](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Resistance%20and%20routes%20to%20power); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat G transcript](../../raw/chats/2026-10-27-chat-G.md)
-> Updated: 2026-10-29
+> Sources: Giglos Wiki Source, 2026-10-29; Chat P transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § Resistance and routes to power](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Resistance%20and%20routes%20to%20power); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat G transcript](../../raw/chats/2026-10-27-chat-G.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md)
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
@@ -20,6 +20,12 @@ There are [two broad ways to topple the regime](#^two-routes): [revolution](#^se
 - This is treacherous because many are ingrained in the propaganda of the mythical, godlike Founder and see the resistance as terrorism. [Z] (C)
 - Sequence: build a movement out of the outer ring, convince the middle ring, add their support and control of the supply lines, then bring the inner ring to its knees. Considerably easier than the peaceful route. [Z] (F) ^sequence
 - Unrest or infighting caused by the protagonist can expose that the ruler has no skill left, letting the inner circle brand the Founder a fraud or puppet. [Z] (C)
+
+### Legitimacy and the true heir (P36)
+
+- Uncovering the corruption or botch job behind Glasgo's split is a possible path to victory: it calls the legitimacy of the throne into question. [Z] (P) ^botch-exposed
+- It creates a natural resistance that believes Glasgo is the true heir of the founder. [Z] (P) ^true-heir
+  - The botched split: [premise ^one-go](../game/premise-and-protagonist.md#^one-go).
 
 ### Peaceful route
 
@@ -53,6 +59,11 @@ Cross-link (rejected-ideas row 24, refined): this [C+] split and the [Z] [stake-
 - Violence raises threat labels that close inner-ring doors. [C] (F)
 - Real-world framing: Gene Sharp's pillars of support, Chenoweth and Stephan on nonviolent campaigns, Granovetter threshold models, Snow and Benford framing theory. [C] (F)
 
+### From chat P (Claude)
+
+- A true-heir movement doesn't have to attack the "mythical, godlike Founder" propaganda; it can claim it, turning the resistance's biggest obstacle into an asset. [C] (P)
+- Proof of the botch is the kind of case that persuades enough of the inner government to veto or impeach (peaceful route), and illegitimacy is a second exposure lever next to "the ruler has no skill left" (revolution). [C] (P)
+
 ## Open questions
 
 - Should supply lines be a simulated resource flow, or an abstract per-ring pressure value? [OPEN] (F)
@@ -72,3 +83,4 @@ Cross-link (rejected-ideas row 24, refined): this [C+] split and the [Z] [stake-
 - [Center entrance evaluation](center-entrance-evaluation.md)
 - [Endings](../game/endings.md)
 - [Other cities](../world/other-cities.md)
+- [Doctrine camps](doctrine-camps.md)

@@ -1,13 +1,15 @@
 # Mitosis
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat N transcript, 2026-11-07
-> Raw: [Giglos Wiki Source § Mitosis, fusion, dissolution and death](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Mitosis%2C%20fusion%2C%20dissolution%20and%20death); [Chat A transcript](../../raw/chats/2026-09-23-chat-A.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md)
-> Updated: 2026-11-07
+> Sources: Giglos Wiki Source, 2026-10-29; Chat N transcript, 2026-11-07; Chat P transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § Mitosis, fusion, dissolution and death](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Mitosis%2C%20fusion%2C%20dissolution%20and%20death); [Chat A transcript](../../raw/chats/2026-09-23-chat-A.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md)
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
 
 [One mechanism](#^one-mechanism), relaxing and re-holding pressure, underlies reproduction, depression and death. A split [needs a lot of food and intense concentration](#^requires), and the [psyche splits unevenly](#^psyche): a half keeps [about half the memories and loses about half the learned skill](#^half). Memory at a split is a recorded tension (T3). [Glasgo's split was deliberate and targeted](#^targeted), so it is not a tension with the half-and-half rule; [trimmed parts are usually thrown out](#^thrown-out).
+
+Chat P: after a split you are [probably comatose until you re-form into two](#^post-split-coma) ([Z?]); the coma Zach means is [a hibernative, energy-conserving one that leaves no memory](#^hibernative). How each doctrine reads that gap is on [doctrine camps](../society/doctrine-camps.md).
 
 ## Canon
 
@@ -31,10 +33,17 @@
   - See [premise ^glasgo-split](../game/premise-and-protagonist.md#^glasgo-split).
 - They usually just throw the trimmed parts out. [Z] (N) ^thrown-out
 
+### Post-split coma (P16–P18)
+
+- The coma Zach means is a hibernative one, meant to conserve energy: a patient in a deep coma like that doesn't remember the time spent in it, unlike the dramatized coma patients who hear relatives' prayers as themes in their dreams. [Z] (P) ^hibernative
+- The coma slightly bungles the idea that "once you split you just immediately start experience in each half", which is perceived doctrinally. [Z] (P)
+  - Doctrinal readings of the coma: [doctrine camps](../society/doctrine-camps.md).
+
 ## Tentative
 
 - Trimming off bad parts surgically is probably a common thing. [Z?] (N)
 - Growing if they eat enough is probably part of the mitosis ritual: get big enough to support two fully grown halves. [Z?] (N)
+- You'd probably be comatose after mitosis until you fully re-form into two. [Z?] (P) ^post-split-coma
 
 ## Unconfirmed
 
@@ -42,10 +51,18 @@
 - Splitting as mandatory "insurance" before dangerous jobs. [C] (C)
 - Relearning after a split is faster than first learning (savings effect). [C] (C)
 
+### From chat P (Claude)
+
+- Splits get timed: you split at darkfall, somewhere safe, because you're helpless until morning; a 12-day night is 16 subjective hours, enough to re-form overnight, so you go to sleep as one and wake up as two. [C] (P)
+- Sequence: concentrate to start the split, dissociate while the pressure relaxes, then lose consciousness while the two bodies condense out. [C] (P)
+- In hibernating ground squirrels, neurons retract their dendrites and lose synapses during deep torpor, then rebuild them within hours of warming up; the post-split coma would be when the distributed substrate is torn down and rebuilt in two bodies, which explains where the half-memory, half-skill loss happens. [C] (P)
+- Degenerate mitosis could be the version where you never wake up. [C] (P)
+
 ## Open questions
 
 - At what size is a severed piece a person rather than inert tissue? [OPEN] (A)
   - Bears on Glasgo: the part trimmed from the long-unchanged founder tip was large enough to constitute a full being ([premise ^full-being](../game/premise-and-protagonist.md#^full-being)).
+  - Candidate answer from chat P, [C+]: [syncytium ^person-criterion](syncytium-and-nuclei.md#^person-criterion) (a full set of nuclear types plus enough node network). Closure proposed at the chat P wrap-up.
 - Is the customary split age one norm, or by trade and lineage? [OPEN] (C)
 
 ## History
@@ -66,3 +83,5 @@
 - [Monks and recordkeepers](../society/monks-and-recordkeepers.md)
 - [Law and courts](../society/law-and-courts.md)
 - [Progression and skill points](../game/progression-and-skill-points.md)
+- [Syncytium and nuclei](syncytium-and-nuclei.md)
+- [Doctrine camps](../society/doctrine-camps.md)

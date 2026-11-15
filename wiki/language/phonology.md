@@ -1,8 +1,8 @@
 # Phonology
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat J transcript, 2026-10-30; Chat L transcript, 2026-11-02
-> Raw: [Giglos Wiki Source § Language, phonology, conlang](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Language%2C%20phonology%2C%20conlang); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat J transcript](../../raw/chats/2026-10-30-chat-J.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md)
-> Updated: 2026-11-03
+> Sources: Giglos Wiki Source, 2026-10-29; Chat J transcript, 2026-10-30; Chat L transcript, 2026-11-02; Chat P transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § Language, phonology, conlang](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Language%2C%20phonology%2C%20conlang); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat J transcript](../../raw/chats/2026-10-30-chat-J.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md)
+> Updated: 2026-11-15
 > Kind: stub
 
 ## Overview
@@ -105,6 +105,10 @@ Chat L describes how speech is produced: [giggles are involuntary vocalizations 
 - Clause boundaries marked by a pulse reset, a short pause, or a lengthened final pulse. [C] (L)
 - Phrase boundaries come from needing a maintenance vent rather than from running out of air, so they fall at clause edges in calm speech and come more often under exertion. [C] (L)
 
+### From chat P (Claude)
+
+- The giggle is a relaxation oscillator, so its pulse rate comes from tank size and valve flow; a big body as the tank with a narrow valve pulses slowly, which suits an 18× slower clock. Pitch is unaffected, because hearing pitch means sorting frequencies in the ear, not resolving time. [C] (P)
+
 ## Open questions
 
 - Phoneme inventory, phonotactics, romanization. [OPEN] (source stub list)
@@ -125,3 +129,4 @@ Chat L describes how speech is produced: [giggles are involuntary vocalizations 
 - [Joy and mood](../society/joy-and-mood.md)
 - [Center/entrance evaluation](../society/center-entrance-evaluation.md)
 - [Giglos as a world](../world/giglos-world.md)
+- [Time perception](../biology/time-perception.md)

@@ -1,13 +1,13 @@
 # Rejected Ideas
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat H "Wiki planning and agent design follow-up", 2026-10-29; Chat J transcript, 2026-10-30; Chat L transcript, 2026-11-02; Chat M transcript, 2026-11-04; Chat N transcript, 2026-11-07; Chat O transcript, 2026-11-09
-> Raw: [Giglos Wiki Source § Rejected or superseded ideas](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Rejected%20or%20superseded%20ideas); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat G transcript](../../raw/chats/2026-10-27-chat-G.md); [Chat H transcript](../../raw/chats/2026-10-29-chat-H.md); [Chat J transcript](../../raw/chats/2026-10-30-chat-J.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat O transcript](../../raw/chats/2026-11-09-chat-O.md)
-> Updated: 2026-11-09
+> Sources: Giglos Wiki Source, 2026-10-29; Chat H "Wiki planning and agent design follow-up", 2026-10-29; Chat J transcript, 2026-10-30; Chat L transcript, 2026-11-02; Chat M transcript, 2026-11-04; Chat N transcript, 2026-11-07; Chat O transcript, 2026-11-09; Chat P transcript, 2026-11-12; Chat Q (DeepSeek) transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § Rejected or superseded ideas](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Rejected%20or%20superseded%20ideas); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat G transcript](../../raw/chats/2026-10-27-chat-G.md); [Chat H transcript](../../raw/chats/2026-10-29-chat-H.md); [Chat J transcript](../../raw/chats/2026-10-30-chat-J.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat O transcript](../../raw/chats/2026-11-09-chat-O.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md); [Chat Q transcript](../../raw/chats/2026-11-12-chat-Q.md)
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
 
-Registry of [X] items. Check here before writing any new claim; a match gets flagged to Zach, not added. Rows 1–27 are seeded from the source table; rows 28–29 come from inline [X] lines and Zach's first-ingest decisions; rows 30–31 from Zach's chat J wrap-up answers; row 32 from chat L; row 33 from chat M; rows 34–39 from chat N; row 40 from chat O.
+Registry of [X] items. Check here before writing any new claim; a match gets flagged to Zach, not added. Rows 1–27 are seeded from the source table; rows 28–29 come from inline [X] lines and Zach's first-ingest decisions; rows 30–31 from Zach's chat J wrap-up answers; row 32 from chat L; row 33 from chat M; rows 34–39 from chat N; row 40 from chat O; rows 41–49 from chat P (row 44 and 45 originate in the DeepSeek chat, Q).
 
 ## Registry
 
@@ -53,6 +53,15 @@ Registry of [X] items. Check here before writing any new claim; a match gets fla
 | 38 | Protagonist as the memory-holding diluted tip with a big, untrained body (Claude's misreading, N17) | The founder got the memory and experience; Glasgo got the skill (Zach, N18) | (N) | replaced by Zach | [premise-and-protagonist](../game/premise-and-protagonist.md) |
 | 39 | The founder hidden from public eye behind the bureaucracy (was [Z?], N28) | The founder could be visible; the hedons limit the visibility (Zach, N30) | (N) | replaced by Zach | [government-and-founder](../society/government-and-founder.md) |
 | 40 | A brown or small red dwarf as Giglos's host, Jupiter-sized but glowing, with room for planets between it and the main star (Zach, O6) | The existing planet, unchanged: "even tho they can be the right size, theyre still higher mass" (O8) | (O) | rejected by Zach | [giglos-world](../world/giglos-world.md) |
+| 41 | Growth "fictionally sped up so they can grow arms at will" (part of a [Z] line, A) | A slowed perceptual clock, F = 18 (P4, P14) | (A, P) | superseded by Zach, chat P (Outdated block) | [body-and-growth](../biology/body-and-growth.md) |
+| 42 | Cells that "share one genome" / "identical genome" (part of [Z] lines, A) | One syncytial cell with different genomes specialized for different purposes (P24, P28) | (A, P) | superseded by Zach, chat P (Outdated blocks) | [body-and-growth](../biology/body-and-growth.md) |
+| 43 | An 11-day total cycle and ~11-day moon orbit ([Z], J) | A 24-day cycle (P14) | (J, P) | superseded by Zach, chat P (Outdated blocks) | [giglos-world](../world/giglos-world.md) |
+| 44 | Keeping D and F close to equal is the constraint (Zach in the DeepSeek chat, Q38; was [Z?]) | A day that feels about 33% longer than an Earth day; F = 18, D = 24 (P12, P14) | (Q, P) | replaced by Zach | [time-perception](../biology/time-perception.md) |
+| 45 | DeepSeek's central "will": a brain or central ganglion, later a central integration hub (Q3, Q31; was [C]) | No central brain; the whole distributed network is the brain (P22) | (Q, P) | rejected by Zach | [body-and-growth](../biology/body-and-growth.md) |
+| 46 | F = D = 11, keeping the 11-day cycle (Claude, P9; was [C]) | F = 18, D = 24 (P14) | (P) | replaced by Zach | [time-perception](../biology/time-perception.md) |
+| 47 | A new hand in about 15–30 subjective minutes (Claude, P9; agreed P10; was [C+]) | Around 10 minutes (P12) | (P) | replaced by Zach | [time-perception](../biology/time-perception.md) |
+| 48 | Hybrid: syncytial foam with a cellular frame and nerve net (Claude, P23; was [C]) | A full syncytium (P24) | (P) | replaced by Zach | [syncytium-and-nuclei](../biology/syncytium-and-nuclei.md) |
+| 49 | Multiple genomes for the ancestors only; modern Giglians single-genome, policed by allorecognition (Claude, P27; was [C]) | Modern multi-genome syncytium that tells good nuclei from cheaters (P28) | (P) | replaced by Zach | [syncytium-and-nuclei](../biology/syncytium-and-nuclei.md) |
 
 ## See Also
 

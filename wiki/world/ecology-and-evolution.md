@@ -62,3 +62,5 @@ The aim is a feasible account of [speciation among asexual Giglian-like organism
 - [Fusion](../biology/fusion.md)
 - [Body and growth](../biology/body-and-growth.md)
 - [Technology level](technology-level.md)
+- [Syncytium and nuclei](../biology/syncytium-and-nuclei.md)
+- [Time perception](../biology/time-perception.md)

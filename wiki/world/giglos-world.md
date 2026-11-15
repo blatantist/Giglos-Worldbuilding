@@ -1,8 +1,8 @@
 # Giglos as a World
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat J transcript, 2026-10-30; Chat M transcript, 2026-11-04; Chat O transcript, 2026-11-09
-> Raw: [Giglos Wiki Source § Naming, terminology, setting basics](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Naming%2C%20terminology%2C%20setting%20basics); [Giglos Wiki Source § Stub pages](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Stub%20pages%20%28little%20or%20no%20material%20yet%29); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat J transcript](../../raw/chats/2026-10-30-chat-J.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat O transcript](../../raw/chats/2026-11-09-chat-O.md)
-> Updated: 2026-11-09
+> Sources: Giglos Wiki Source, 2026-10-29; Chat J transcript, 2026-10-30; Chat M transcript, 2026-11-04; Chat O transcript, 2026-11-09; Chat P transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § Naming, terminology, setting basics](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Naming%2C%20terminology%2C%20setting%20basics); [Giglos Wiki Source § Stub pages](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Stub%20pages%20%28little%20or%20no%20material%20yet%29); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat J transcript](../../raw/chats/2026-10-30-chat-J.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat O transcript](../../raw/chats/2026-11-09-chat-O.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md)
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
@@ -12,6 +12,8 @@ What existed before Chat J: "Third moon of Giglos" ([naming](naming-and-terminol
 Chat J covered astronomy and climate. Zach's starting constraints: [overly long days and nights would push temperatures to extremes](#^long-nights), [an atmosphere helps trap and propagate heat](#^atmo-heat), and he was already assuming a [dense (more than Earth, less than Venus) and damp atmosphere](#^dense-damp), alongside the existing [very humid atmosphere](ecology-and-evolution.md#^humid). He settled an [11 day total day–night cycle](#^eleven-day), that Giglos is [tidally locked](#^tidal-lock), [no constant rain](#^no-constant-rain), and a [tilted orbit so total eclipses are rare](#^tilted-orbit): a [~30 degree tilt](#^tilt-30), with the moon orbiting the equator of a [planet rotated 30 degrees](#^planet-tilt-30), a [~4 year planet orbit](#^year-4) and a [brighter sun](#^brighter-sun). The layout is [a ring, then two smaller moons, then Giglos third](#^ring-layout). Naming: the [planet and sun stay unnamed for now](#^unnamed), and [Giglos is an exonym for the system and the third moon](#^exonym). He agreed to a [planet year of a few Earth years](#^planet-year) ([C+]) and likes Claude's time-of-day weather ideas for now ([C+], at his request), with [detail deferred to the late polish passes](#^weather-deferred). The [spore-rhythm idea](#^spore-rhythm) is noted as a possible background idea only, explicitly not canon yet ([C+]). He wants [high clouds, so there's rarely clear sky](#^high-clouds). His earlier sideways moon orbit and far orbit are superseded ([X], see History). Everything on eclipses, orbit distance and how a long night stays mild is Claude's unconfirmed physics ([C]). Several earlier [OPEN]s are answered in Chat J and marked resolved; the lines stay.
 
 Chat M: Zach called the open desert outdated (T6 resolved; see [ecology](ecology-and-evolution.md#^no-desert)). The [atmosphere is dense and tall, with very tall cloud columns](#^tall-atmo). He set the moon at [about 2/3 Earth's radius and 0.66 g](#^gravity), [more massive than Mars](#^more-than-mars), because [lower gravity suits gelatinous beings](#^low-g). Claude's derived figures (Earth-like density, ~0.29 Earth mass) are [C+]. That the moon heats evenly is Zach's tentative view ([Z?]); Claude's heat-transport and climate explanation is unconfirmed ([C]).
+
+Chat P lengthened the cycle: with Giglians on a [slow perceptual clock](../biology/time-perception.md#^clock), [a long night still feels day-length](#^far-orbit-reason), so the full cycle is now [24 days](#^cycle-24) and the 11-day lines below are outdated. The air at [about 3× Earth's density](#^air-3x) is [C+].
 
 Chat O: after a video about shepherd moons, Zach made the ring [a close-in ring held by two small shepherd moons, with Giglos still the third moon](#^shepherd-ring), the [two little moons still large enough to be visible in the sky from Giglos](#^visible-shepherds). A [wider main ring between the shepherds and the planet](#^main-ring) is Claude's suggestion that Zach liked ([C+]). What Giglians would see (the two rings, and occasionally the moons), that open sky would probably be rare, and that Giglians likely won't have significant astronomy or astrology are Zach's tentative views ([Z?]). His brown or red dwarf host idea is dropped ([X], see History). The ring physics (moonlet sizes, brightness, the edge-on view, a slight orbit tilt) is Claude's, unconfirmed ([C]). Whether "third moon" counts only the large moons is open.
 
@@ -27,6 +29,10 @@ Chat O: after a video about shepherd moons, Zach made the ring [a close-in ring 
 - Zach does not want it to be constantly raining. [Z] (J) ^no-constant-rain
 - Zach wants a tilted orbit so total eclipses are rare. [Z] (J) ^tilted-orbit
 - An 11 day total day–night cycle ("correct, 11 day total cycle", confirming Claude's reading of "~5-6 day day and night" as about 5–6 days of light then 5–6 of dark). [Z] (J) ^eleven-day
+
+> **Status: Outdated (2026-11-15)**
+> Chat P (P14): the full cycle is now 24 days ([^cycle-24](#^cycle-24)).
+
 - The atmosphere is already damp, warm, and dense, so clouds are bound to form. [Z] (J)
 - Lots of clouds that stretch high up so there's rarely clear sky, just soft light and occasional shafts of light ("idk i like there being lots of clouds but i want them to stretch high up"). [Z] (J) (was [Z?], changed 2026-10-30) ^high-clouds
 - Planet year of a few Earth years ("yea a few earth years sounds about right", agreeing with Claude's "several Earth years"). [C+] (J) ^planet-year
@@ -37,6 +43,10 @@ Chat O: after a video about shepherd moons, Zach made the ring [a close-in ring 
 - Moon orbit tilt of ~30 degrees ("so i agree, ~30 degree tilt"). [Z] (J) ^tilt-30
 - Planet orbit of ~4 years ("~4 year planet orbit"). [Z] (J) ^year-4
 - Moon orbit of ~11 days ("~11 day moon orbit"). [Z] (J)
+
+> **Status: Outdated (2026-11-15)**
+> Chat P: a 24-day cycle under tidal lock means a 24-day orbit ([^cycle-24](#^cycle-24)). The [C] numbers built on 11 days (orbit distances, ring views per orbit, eclipse spacing) have not been redone.
+
 - A brighter sun to compensate (for the farther planet). [Z] (J) ^brighter-sun
 - A larger orbit makes the large planet at the center make more sense anyways. [Z] (J)
 - Zach assumed the moon orbits around the planet's equator ("yea i assumed orbit around the equator, if i'm understanding what you mean"). [Z] (J) ^equatorial
@@ -84,6 +94,14 @@ Detail deferred to late polish passes ([deferral](#^weather-deferred)).
 - Dusk: storms fade; strong winds blow toward the night side; breaks in the cloud let shafts of light through most often here. [C+] (J)
 - Night (days 6–11): steady cooling; clouds settle lower, with drizzle and dew early on and thick fog late; mostly calm. [C+] (J)
 - Most of the cycle is dry and overcast, and the heavy rain falls in a few afternoon days. [C+] (J)
+
+### Day length and air (Chat P, P10–P14)
+
+- Zach had only rejected the far orbit because it would make days too long on a human timescale; on the slow perceptual clock an 11–15 day night still feels day-length. [Z] (P) ^far-orbit-reason
+  - Revisits [rejected idea 31](../meta/rejected-ideas.md) (far orbit); flagged at the chat P wrap-up.
+- The full day–night cycle is 24 days (D = 24, picked with F = 18 from Claude's table; [time perception ^f-d](../biology/time-perception.md#^f-d)). [Z] (P) ^cycle-24
+- The air is about 3× Earth's density (about 3 bar at Earth-like temperatures; Venus is over 50×). [C+] (P) ^air-3x
+  - Claude's proposal (P9); Zach agreed (P10).
 
 ## Tentative
 
@@ -319,6 +337,11 @@ Detail deferred to late polish passes ([deferral](#^weather-deferred)).
 - From the near side of Giglos, the planet would span about 6°, roughly 12 times the width of our full Moon, with the inner moons as small discs crossing in front of it. [C] (J)
 - Under the near-permanent high clouds, all of that would be visible only in rare clear breaks, which could make for a strong cultural moment. [C] (J)
 
+### Longer cycle (Chat P, Claude)
+
+- At D = 24 the night is 12 days; chat J's tiers put 1–2 week nights at "workable, needs oceans or heat from the planet's pull", and tidal flexing (M) plus the denser air cover it. [C] (P)
+- Around a Jupiter-mass planet a 24-day orbit is about 2.4M km out; Callisto orbits at 1.9M km with a 16.7-day orbit. [C] (P)
+
 ## Open questions
 
 - Whether Giglos is the planet, the moon, or the city-state is not pinned down. [OPEN] (source stub list)
@@ -327,6 +350,7 @@ Detail deferred to late polish passes ([deferral](#^weather-deferred)).
 - Are there eclipse seasons? [OPEN] (J)
 - Should Giglians have a day–night cycle their bodies are built around, or a mild one that stays in the background? [OPEN] (J)
 - With the shepherds visible from Giglos, does "third moon" count only the large moons? [OPEN] (O)
+- Redo the unconfirmed numbers built on an 11-day orbit (chats J and O: orbit distances, ring views per orbit, eclipse spacing) for a 24-day orbit. [OPEN] (P)
 
 ## History
 
@@ -362,3 +386,4 @@ Detail deferred to late polish passes ([deferral](#^weather-deferred)).
 - [Technology level](technology-level.md)
 - [Tensions](../meta/tensions.md)
 - [Phonology](../language/phonology.md) (posh-center accent and the weather, J28)
+- [Time perception](../biology/time-perception.md)

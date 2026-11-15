@@ -1,13 +1,15 @@
 # Fusion (Merging)
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat M transcript, 2026-11-04
-> Raw: [Giglos Wiki Source § Mitosis, fusion, dissolution and death](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Mitosis%2C%20fusion%2C%20dissolution%20and%20death); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md)
-> Updated: 2026-11-07
+> Sources: Giglos Wiki Source, 2026-10-29; Chat M transcript, 2026-11-04; Chat P transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § Mitosis, fusion, dissolution and death](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Mitosis%2C%20fusion%2C%20dissolution%20and%20death); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md)
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
 
 Fusion [allows gene mixing, a marriage analog and inner-circle inbreeding](#^why); [compatibility for fusion is the species boundary](#^boundary) ([C+]), and it [underlies elite skill transplant](#^transplant).
+
+Chat P: Zach set up [an opposition party that wants to capture Glasgo and force a re-fusion](../society/government-and-founder.md#^opposition), and [rejected re-fusing Glasgo with the Founder as a good ending](../game/endings.md#^refusion-bad). With a multi-genome syncytium, what fusion is for biologically is open again.
 
 ## Canon
 
@@ -25,6 +27,17 @@ Fusion [allows gene mixing, a marriage analog and inner-circle inbreeding](#^why
 - Failed fusion leaving a necrotic scar. [C] (C)
 - If immunity is allorecognition, infection is a version of the same problem as fusion: fusion means deliberately suspending the defense that normally kills a foreign body, and failed-fusion scars become immune rejection. [C] (M)
 
+### From chat P (Claude)
+
+- Compatible *Physarum* blobs fuse, and genetic compatibility loci decide whether they can: a near-exact match for the species-boundary idea. [C] (P)
+- A polyploid syncytium can fix mutations internally (DeepSeek's gene conversion, Q11), and performance culling purges damaged nuclei, so fusion loses its role against Muller's ratchet. [C] (P)
+- Fusing two genetically different Giglians would briefly recreate the ancestral heterokaryon, and the next split would sort the nuclei into new mixes: the fungal parasexual cycle, a reason for fusion based on diversity rather than mutation repair. [C] (P)
+- The opposition party's forced re-fusion gives fusion its strongest story reason so far: an antagonist's tool and a loss state, not a good ending. [C] (P)
+
+## Open questions
+
+- With culling handling mutation repair, what is fusion for: bringing in new genome variants, the skill harvest, or neither? [OPEN] (P)
+
 ## See Also
 
 - [Mitosis](mitosis.md)
@@ -32,3 +45,4 @@ Fusion [allows gene mixing, a marriage analog and inner-circle inbreeding](#^why
 - [State repression](../society/state-repression.md)
 - [Government and the Founder](../society/government-and-founder.md)
 - [Monks and recordkeepers](../society/monks-and-recordkeepers.md)
+- [Syncytium and nuclei](syncytium-and-nuclei.md)

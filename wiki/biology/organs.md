@@ -1,8 +1,8 @@
 # Giglian Organs
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat L transcript, 2026-11-02; Chat M transcript, 2026-11-04; Chat N transcript, 2026-11-07
-> Raw: [Giglos Wiki Source § Giglian biology](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Giglian%20biology); [Giglos Wiki Source § Stub pages](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Stub%20pages%20%28little%20or%20no%20material%20yet%29); [Chat A transcript](../../raw/chats/2026-09-23-chat-A.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md)
-> Updated: 2026-11-07
+> Sources: Giglos Wiki Source, 2026-10-29; Chat L transcript, 2026-11-02; Chat M transcript, 2026-11-04; Chat N transcript, 2026-11-07; Chat P transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § Giglian biology](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Giglian%20biology); [Giglos Wiki Source § Stub pages](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Stub%20pages%20%28little%20or%20no%20material%20yet%29); [Chat A transcript](../../raw/chats/2026-09-23-chat-A.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md)
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
@@ -194,6 +194,12 @@ Speech capacity rests on [three variables](#^three-variables): [held pressure, t
 - Splitting halves your voice: a freshly split giglian speaks in shorter bursts until they eat back up. [C] (N)
 - Mass is the slow, expensive scale (months of food); stretch tolerance is the cheap, trainable one, with a risk ceiling. [C] (N)
 
+### From chat P (Claude)
+
+- *Physarum* engulfs bacteria inside its single cell, so engulfing immunity still works in a syncytium; the cheater threat becomes foreign nuclei slipping into the shared cytoplasm, which really happens in fungi. [C] (P)
+- At F = 18, the *Physarum*-style streaming that reverses every 1–2 real minutes is a reversal every 3–7 subjective seconds: a slow, visible pulse like the one a medic would read. [C] (P)
+- Denser air (about 3× Earth's) gives more oxygen per breath volume, easing the problem that skin-breathers tend to be small and slow; a lower oxygen fraction would offset the fire risk. [C] (P)
+
 ## Open questions
 
 - Missing: decisions on eyes, hearing, digestion, respiration, filtering, waste. [OPEN] (source stub list)
@@ -226,3 +232,5 @@ Speech capacity rests on [three variables](#^three-variables): [held pressure, t
 - [Joy and mood](../society/joy-and-mood.md)
 - [Medicine and drugs](../society/medicine-and-drugs.md)
 - [Dissolution and death](dissolution-and-death.md)
+- [Syncytium and nuclei](syncytium-and-nuclei.md)
+- [Time perception](time-perception.md)

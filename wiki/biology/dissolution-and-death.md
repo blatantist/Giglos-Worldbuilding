@@ -1,8 +1,8 @@
 # Dissolution and Death
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat M transcript, 2026-11-04
-> Raw: [Giglos Wiki Source § Mitosis, fusion, dissolution and death](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Mitosis%2C%20fusion%2C%20dissolution%20and%20death); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md)
-> Updated: 2026-11-04
+> Sources: Giglos Wiki Source, 2026-10-29; Chat M transcript, 2026-11-04; Chat P transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § Mitosis, fusion, dissolution and death](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Mitosis%2C%20fusion%2C%20dissolution%20and%20death); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md)
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
@@ -34,12 +34,14 @@ Note (Zach, first ingest): the two lines above are compatible, not a tension. "a
 - Dried remains feed the fungi. [C] (D)
 - Acute goop keeps lumps of frame and trained tissue. [C] (D)
 - Fuel state of cells as a second forensic reading. [C] (D)
+- An uncontrolled split skips the pre-split mixing, so the pieces lack essential nuclear types and become goop; see [syncytium and nuclei](syncytium-and-nuclei.md). Degenerate mitosis could be the version where you never wake up from the post-split coma ([mitosis](mitosis.md)). [C] (P)
 
 ## Open questions
 
 - Is an early cascade reversible if the stressor stops, or is there a point of no return? [OPEN] (D)
 - Do halves of an involuntary split inherit the low baseline (spiral) or get brief relief? [OPEN] (D)
 - When the collapsed ball scales up, do facial features stretch or stay small? [OPEN] (D)
+- With no central brain, is the head last to go because higher-level areas cluster there, or only for structural reasons (chat M's unconfirmed idea that it keeps its own channels open longest)? [OPEN] (P)
 
 ## History
 
@@ -54,3 +56,4 @@ Note (Zach, first ingest): the two lines above are compatible, not a tension. "a
 - [State repression](../society/state-repression.md)
 - [Law and courts](../society/law-and-courts.md)
 - [Body and growth](body-and-growth.md)
+- [Syncytium and nuclei](syncytium-and-nuclei.md)

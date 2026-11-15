@@ -1,8 +1,8 @@
 # State Repression
 
-> Sources: Giglos Wiki Source, 2026-10-29
-> Raw: [Giglos Wiki Source § State repression](../../raw/giglos/2026-10-29-giglos-wiki-source.md#State%20repression); [Chat B transcript](../../raw/chats/2026-10-05-chat-B.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md)
-> Updated: 2026-10-29
+> Sources: Giglos Wiki Source, 2026-10-29; Chat P transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § State repression](../../raw/giglos/2026-10-29-giglos-wiki-source.md#State%20repression); [Chat B transcript](../../raw/chats/2026-10-05-chat-B.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md)
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
@@ -19,6 +19,8 @@ The regime controls dissent [mainly through forced splitting](#^summary): dissen
 - Since involuntary splitting comes from letting go, the upper class can force subjects to split a certain way through controlled torture or trauma. [Z] (D)
 - Forced splitting is a secret but common way of controlling dissent: forcibly split off just the piece or pieces holding dissent, then kill or incinerate that part. [Z] (D) ^forced
 - Subjects with too much dissent to destroy, because the dissenting piece constitutes a mitosed person, are exiled to the outskirts or to a prison or camp, probably in the outskirts. [Z] (D) ^exile
+- For less important (non-elite) people or persons of interest, they'd rather just exile or imprison than split them. [Z] (P) ^exile-over-split
+  - Context: Zach's reply (P34) to Claude's point that the state already exiles whole-person dissent ([^exile](#^exile), P33).
 
 ### Forced collapse as torture
 
@@ -35,6 +37,11 @@ The regime controls dissent [mainly through forced splitting](#^summary): dissen
 
 - Manufactured food scarcity on the outskirts and controlled distribution in the middle rings (see [the city](the-city.md)). [Z] (C)
 
+## Tentative
+
+- Perhaps there is already precedent on how to purge safely: in steps over a longer period. [Z?] (P) ^staged-purge
+  - Skipped in the founder's case: [premise ^one-go](../game/premise-and-protagonist.md#^one-go).
+
 ## Unconfirmed
 
 - Interrogators can steer forced splits. [C] (D)
@@ -48,6 +55,10 @@ The regime controls dissent [mainly through forced splitting](#^summary): dissen
 - Exiles are memory-washed by a further split. [C] (C, D)
 - Waste halves of true-believer donors are ideal resistance messengers to the middle ring. [C] (C)
 - Overshot interrogations leave lumpy goop that loyalists homogenize; a "too chronic" death becomes a tell. [C] (D)
+
+### From chat P (Claude)
+
+- Why staging works: each small trim takes out some skill-bearing tissue but never a full set of nuclear types, so every piece is waste; between steps the Giglian regrows the lost mass overnight, and regrown tissue comes back untrained, so the skill stays gone. Doing it all at once takes enough body in one piece to carry every type. [C] (P)
 
 ## Open questions
 
@@ -69,3 +80,4 @@ The regime controls dissent [mainly through forced splitting](#^summary): dissen
 - [Law and courts](law-and-courts.md)
 - [Premise and protagonist](../game/premise-and-protagonist.md)
 - [Medicine and drugs](medicine-and-drugs.md)
+- [Syncytium and nuclei](../biology/syncytium-and-nuclei.md)

@@ -1,8 +1,8 @@
 # Government and the Founder
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat L transcript, 2026-11-02; Chat N transcript, 2026-11-07
-> Raw: [Giglos Wiki Source § Government, the Founder, elites](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Government%2C%20the%20Founder%2C%20elites); [Chat B transcript](../../raw/chats/2026-10-05-chat-B.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md)
-> Updated: 2026-11-07
+> Sources: Giglos Wiki Source, 2026-10-29; Chat L transcript, 2026-11-02; Chat N transcript, 2026-11-07; Chat P transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § Government, the Founder, elites](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Government%2C%20the%20Founder%2C%20elites); [Chat B transcript](../../raw/chats/2026-10-05-chat-B.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md)
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
@@ -10,6 +10,8 @@
 The state is a [city-state-corporation run as a direct line of control from the Founder](#^state). [The original founder no longer exists](#^founder-def); [rank tracks split distance](#^rank). The current ruler [holds memory but has lost skill](#^ruler), which the regime [restores by skill harvest](#^restore). [Removing the Founder runs through a council vote](#^council). The founding origin is tentative [Z?], with two versions in tension (T10): a betrayal and slaughter of the settling party (C), or a settler group split from the founder that shared its ideals (L). The Founder lore is in tension with the original game premise (T1).
 
 Chat N: [the founder split a limited number of times, forming a hierarchy of dilution](#^dilution-hierarchy); [the head went unsplit for centuries until the hierarchy decided they needed to split again](#^head-unsplit). [The city is composed of only the founder's lineage](#^one-lineage), and [the head is "the founder" only in quotes](#^founder-quotes). [The upper class speak eloquent garbage about their doctrine but just make decisions](#^eloquent-garbage); [hedonistic lazy elites pretend to be skilled because of their large tanks](#^hedons). [Large and able differs from just large](#^large-and-able); [the hedons limited the able founder's visibility](#^limit-visibility), and [after the split they could show off the just-large figurehead](#^inversion).
+
+Chat P: [mitosis is disavowed in the center](#^center-no-mitose), so [elites only know small purges](#^small-purges), which is how they botched the founder's split ([premise](../game/premise-and-protagonist.md#^one-go)). [An opposition party wants to capture Glasgo and force a re-fusion](#^opposition).
 
 ## Canon
 
@@ -45,6 +47,8 @@ Chat N: [the founder split a limited number of times, forming a hierarchy of dil
 - Elites know clean splitting because the founder had to mitose to plan the city and learned it well. Knowledge is graded: leaders get the memory and skill as backup, workers are not given it. [Z] (C)
 - Leaders likely know what the main pain medicine does (tobacco-industry style) but keep plausible deniability, since they rarely had to work for their position and can claim no memory of its effects beyond covered-up recreational-use scandals. Only a token few loyal climbers from below know firsthand. [Z] (C)
 - Fusion within the inner circle brings inbreeding. [Z] (C)
+- Mitosis is disavowed in the center, in an "if you make it to the center, there's no need to mitose" way, not a deeper disgust of it. [Z] (P) ^center-no-mitose
+- The elites could only have experience with small purges. [Z] (P) ^small-purges
 
 ### Size, visibility and the hedons (N16–N34)
 
@@ -62,6 +66,11 @@ Chat N: [the founder split a limited number of times, forming a hierarchy of dil
 
 - Removing the Founder runs through a council vote, not a democratic election. [Z] (F) ^council
 - Ousting the top levels, up to the Founder seat, requires replacing enough of the rest of government to veto or impeach them. [Z] (F)
+
+### Factions over Glasgo (P40–P44)
+
+- An opposition party wants to capture Glasgo and force them to re-fuse with the Founder. [Z] (P) ^opposition
+  - Religious support and opposition: [doctrine camps](doctrine-camps.md).
 
 ## Tentative
 
@@ -93,6 +102,13 @@ Chat N: [the founder split a limited number of times, forming a hierarchy of dil
 - Calling the head the Founder is a doctrinal position, so the regime's legitimacy quietly depends on the continuity camp being right. [C] (N)
 - Eloquence has two layers: rhetoric (phrasing, doctrine-speak), in which elites are trained, and breath (circulation stamina), about which they are lazy; they sound polished in a short formal address and fall apart in a sustained exchange. [C] (N)
 - A lazy elite's long dump followed by a long silence has the same shape as a reflex suppressor's curve. [C] (N)
+
+### From chat P (Claude)
+
+- A split can drop half of you out of the center ("Outskirts residents are often there because a greedy mitosis put the good parts in the other half"), so once you're in the center splitting is pure downside; that fits the head going unsplit for centuries and elites knowing clean splitting only as backup. [C] (P)
+- If the center counts memory as what makes a person, a skill-only, comatose piece doesn't register as one; a partial answer to the open chat F question of what a life values most ([identity doctrines](identity-doctrines.md)). [C] (P)
+- Center politics becomes three-way: incumbents behind the "safe" figurehead want Glasgo hidden or destroyed, since Glasgo proves their botch; the restorationist opposition needs Glasgo alive to fuse back; the resistance backs Glasgo as the true heir. Glasgo could play the two center factions off against each other. [C] (P)
+- Glasgo is the ultimate donor for the skill harvest ([^restor](#^restor)), because the skill being harvested is the Founder's own. [C] (P)
 
 ## Open questions
 

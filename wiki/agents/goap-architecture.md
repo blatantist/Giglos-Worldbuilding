@@ -84,3 +84,4 @@ Cross-link (rejected-ideas row 24, refined): the stake-weighting claim above and
 - [Player agent and dialogue](../game/player-agent-and-dialogue.md)
 - [Resistance](../society/resistance.md)
 - [Prior art](../project/prior-art.md)
+- [Body and growth: neural network](../biology/body-and-growth.md#^no-central-brain) (the Giglian network has the same hierarchical shape)

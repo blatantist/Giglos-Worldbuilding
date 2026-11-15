@@ -1,8 +1,8 @@
 # Premise and Protagonist
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat N transcript, 2026-11-07
-> Raw: [Giglos Wiki Source § Game design: premise, protagonist, paths](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Game%20design%3A%20premise%2C%20protagonist%2C%20paths); [Chat B transcript](../../raw/chats/2026-10-05-chat-B.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md)
-> Updated: 2026-11-07
+> Sources: Giglos Wiki Source, 2026-10-29; Chat N transcript, 2026-11-07; Chat P transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § Game design: premise, protagonist, paths](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Game%20design%3A%20premise%2C%20protagonist%2C%20paths); [Chat B transcript](../../raw/chats/2026-10-05-chat-B.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md)
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
@@ -10,6 +10,8 @@
 The game is [an RPG where a cast-off half of the Founder lineage works to topple the regime](#^summary). The [working plot](#^plot) has the leader split off a "weak" half that becomes the protagonist, [the most capable dissenter](#^capable). Later lore says [the original founder no longer exists](../society/government-and-founder.md); whether the protagonist is therefore half of the diluted ruler is [Claude's unconfirmed reading](#^refine) [C]. Premise vs Founder lore is tension T1, unresolved. The motive for the split leans on purge by mitose, which is [C+].
 
 Chat N names the protagonist [Glasgo](#^glasgo). [A political feud forced the "founder" tip to mitose into a safe figurehead](#^feud), along [humanity vs fascist resolve](#^axis): [the founder got the memory and experience, Glasgo got the skill but has to learn to use it](#^glasgo-split). Because [the tip had gone unchanged for so long, the split-off part was a full being](#^full-being), and [revolutionaries captured and rehabilitated it](#^rehabilitated).
+
+Chat P explains why Glasgo survived as a person. A [routine purge just creates waste](#^purge-vs-glasgo), but the founder's trim was big enough to be Glasgo, and [the center botched it](#^one-go) out of [mismanagement and incompetence](#^mismanagement): [they couldn't get support to exile the founder](#^no-exile) and elites only knew small purges ([government ^small-purges](../society/government-and-founder.md#^small-purges)). The [C+] personhood criterion is on [syncytium and nuclei](../biology/syncytium-and-nuclei.md#^person-criterion). Exposing the botch is [a path to victory](../society/resistance.md#^botch-exposed), [an opposition party wants Glasgo re-fused](../society/government-and-founder.md#^opposition), and [re-fusion is not a good ending](endings.md#^refusion-bad).
 
 ## Canon
 
@@ -35,6 +37,18 @@ Chat N names the protagonist [Glasgo](#^glasgo). [A political feud forced the "f
 - For a long time, based on tradition, the founder tip went unchanged to stay true to their ideals, so the part split off is large enough to constitute a full being. [Z] (N) ^full-being
 - The few revolutionaries/spies that did exist captured and rehabilitated the thrown-out waste into their chosen one, Glasgo. [Z] (N) ^rehabilitated
 
+### Glasgo's botched split (P30–P36)
+
+- A routine purge of anti-state thought or ability just creates waste, not a second person; the founder's large accumulated purge split off enough to constitute Glasgo. [Z] (P) ^purge-vs-glasgo
+  - What separated the two was under-specified before; Zach (P30) says the nuclear-type criterion cleans it up: [syncytium ^person-criterion](../biology/syncytium-and-nuclei.md#^person-criterion) [C+].
+- The elites missed that the waste was enough to constitute a person because they could only have experience with small purges ([government ^small-purges](../society/government-and-founder.md#^small-purges)). [Z] (P)
+- It is a case of mismanagement, political buffoonery and incompetence. [Z] (P) ^mismanagement
+- In the founder's case they couldn't get the support to exile them, so they mismanaged a mitose, thinking it would just be a normal purge. [Z] (P) ^no-exile
+- Due to the mismanagement, the split got done in one go. [Z] (P) ^one-go
+  - The safer staged precedent is [Z?]: [state repression ^staged-purge](../society/state-repression.md#^staged-purge).
+- A record showing the staged protocol was skipped would make a natural codex entry or quest find, since it is evidence the regime made Glasgo itself. [C+] (P)
+  - Claude (P35); Zach, P36: "yea absolutely, thered be a possible path to victory by uncovering the corruption/botch job". The victory path: [resistance ^botch-exposed](../society/resistance.md#^botch-exposed).
+
 ## Unconfirmed
 
 - Reconcile: later lore says the original founder no longer exists and the Founder is a diluted lineage tip with memory but little skill, so the protagonist is half of that diluted ruler. [C] (C) (was [Z], retagged 2026-10-29 after transcript check) ^refine
@@ -48,6 +62,14 @@ Chat N names the protagonist [Glasgo](#^glasgo). [A political feud forced the "f
 - Glasgo's circulation is capable but untrained, a high latent ceiling with the know-how missing, which justifies the skill tree. [C] (N)
 - At the end of the game Glasgo could outlast the Founder in a long debate or confrontation, set up by the tank-vs-circulation mechanic. [C] (N)
 - A small, trained outer-ring speaker can outlast a lazy elite in a long exchange; a good scene for the protagonist. [C] (N)
+
+### From chat P (Claude)
+
+- The founder's purge couldn't stay small: the tip went unchanged for a long time, what had to go was the ability, and skill lives in local tissue throughout the body, so removing it took large regions, which inevitably carry every nuclear type. Glasgo was viable because of what was removed, not only how much. [C] (P)
+- The viable piece dropped into the post-split coma and looked exactly like waste, so it was thrown out; the revolutionaries who "rehabilitated the thrown-out waste" were nursing a comatose being through its re-forming, probably feeding it mass. [C] (P)
+- Two of Claude's readings for how the state missed it: institutional knowledge (the purge apparatus handles whole-person cases among commoners, while center elites only know private, small trims) and a misread case (a memoryless, comatose piece doesn't register as a person if the center counts memory). [C] (P)
+  - Zach, P34: "well idk it can be both".
+- Under the state's own succession rule ("fewest splits from the original"), the figurehead and Glasgo are each exactly one split from the old tip, so Glasgo's claim is equal; the tie-break, memory versus skill, is doctrinal. [C] (P)
 
 ## Open questions
 
@@ -69,3 +91,5 @@ Chat N names the protagonist [Glasgo](#^glasgo). [A political feud forced the "f
 - [State repression](../society/state-repression.md)
 - [Monks and recordkeepers](../society/monks-and-recordkeepers.md)
 - [Codex and artbook](codex-and-artbook.md)
+- [Syncytium and nuclei](../biology/syncytium-and-nuclei.md)
+- [Doctrine camps](../society/doctrine-camps.md)
