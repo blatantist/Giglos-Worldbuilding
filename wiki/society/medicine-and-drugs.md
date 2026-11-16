@@ -1,8 +1,8 @@
 # Medicine, Drugs and Early Technology
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat L transcript, 2026-11-02; Chat M transcript, 2026-11-04
-> Raw: [Giglos Wiki Source § Medicine, drugs, early technology](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Medicine%2C%20drugs%2C%20early%20technology); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md)
-> Updated: 2026-11-04
+> Sources: Giglos Wiki Source, 2026-10-29; Chat L transcript, 2026-11-02; Chat M transcript, 2026-11-04; Chat Q (DeepSeek) transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § Medicine, drugs, early technology](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Medicine%2C%20drugs%2C%20early%20technology); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat Q transcript](../../raw/chats/2026-11-12-chat-Q.md)
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
@@ -54,6 +54,11 @@ Giglian medicine is [mostly topical herbalism, constrained by one rule](#^rule):
 - If the pain medicine flattens valence, addicted workers might speak with a distinctive calm but unpressured evenness, making addiction audible. [C] (L)
 - With no natural deserts, drying out is a local or man-made risk: furnaces, kilns, deep mine shafts and factory heat in the outer ring create the only dry air most giglians meet, so dehydration is an outer-ring work injury. [C] (M)
 - Disease and depression spiral: pressure drives circulation, which drives the sweeping of invaders; a low-pressure giglian filters worse and gets sick more often, and sickness lowers pressure. [C] (M)
+
+### From the DeepSeek chat (DeepSeek, Q)
+
+- Cancer as cells losing their "bioelectric address": a morphological error could show up as a localized cancer or a partial, uncontrolled transformation of a body part (Q1, Q3). [C] (Q)
+- Healing means restoring a lost or corrupted form; a Giglian who wants to be different raises body modification, dysmorphia and consent (Q1). [C] (Q)
 
 ## Open questions
 

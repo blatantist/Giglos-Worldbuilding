@@ -1,8 +1,8 @@
 # Ecology and Deep-Time Evolution
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat M transcript, 2026-11-04
-> Raw: [Giglos Wiki Source § Ecology and deep-time evolution](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Ecology%20and%20deep-time%20evolution); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md)
-> Updated: 2026-11-04
+> Sources: Giglos Wiki Source, 2026-10-29; Chat M transcript, 2026-11-04; Chat Q (DeepSeek) transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § Ecology and deep-time evolution](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Ecology%20and%20deep-time%20evolution); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat Q transcript](../../raw/chats/2026-11-12-chat-Q.md)
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
@@ -24,6 +24,13 @@ The aim is a feasible account of [speciation among asexual Giglian-like organism
 
 - Genome as vocabulary: each species' genome fixes which organs and cell types it can grow (a bird analog grows bird eyes and wings; a Giglian grows a Giglian eye, arm and hand). Within that catalog the individual chooses arrangement and count. A bird analog could learn a more hand-shaped wing but stays bounded by its biology. [Z] (D) ^vocab
 - Heredity of learned skill is real for them because they physically inherit the substrate holding experience; Zach agreed this looks Lamarckian but is true given their function. [Z] (C)
+- Giglians are sapient beings, and plants certainly are not. [Z] (Q) ^sapient
+
+## Tentative
+
+- The distributed neural substrate is already common in plants. [Z?] (Q)
+- From the vine study, plants are at basically the animal cognition level of sensory awareness: vines found a pole in an arbitrary direction, and refused to grab it if it was already occupied by another species. [Z?] (Q)
+  - Zach's memory; DeepSeek said it blends three separate studies (Q27, below).
 
 ## Unconfirmed
 
@@ -44,6 +51,14 @@ The aim is a feasible account of [speciation among asexual Giglian-like organism
 - Fused-lineage chimeras. [C] (C)
 - Hybridization by absorption. [C] (C)
 - Forced incompatible fusion as an attack (necrotic scar). [C] (C)
+
+### From the DeepSeek chat (DeepSeek, Q)
+
+- Plants run distributed electrical signaling without a brain (action and variation potentials, glutamate-like receptor signaling, calcium waves): a precedent for the Giglians' distributed substrate (Q25). [C] (Q)
+- Evolutionary story: sessile, growth-based lineage → distributed electrical morphogenetic control → local neural-like computation → dynamic morphology (Q25). [C] (Q)
+- The vine memory blends a 2025 pea-plant study (tendrils adjusted to how supports are distributed), a 2017 paper on *Cayratia japonica* (tendrils avoid their own kind by contact chemoreception) and the 2024 Ig Nobel work on *Boquila trifoliolata* (mimicking nearby leaves, even plastic ones) (Q27). [C] (Q)
+- Zach's three papers: pea plants preferred a thinner support (2023 study); sagebrush communicates better with kin via volatile cues; a 2021 review frames plants as cognitive via plant synapses and action potentials (Q29). [C] (Q)
+- Plants have the substrate but lack the complexity and integration for sapience (density of processing elements, working memory, self-model, planning); the Giglians add those (Q31). [C] (Q)
 
 ## Open questions
 

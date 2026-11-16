@@ -21,6 +21,11 @@ A Giglian is [a syncytium](#^syncytium): one cell with many nuclei, replacing th
 - A trimmed piece is a person if it carries a full set of nuclear types plus enough node network; anything less is waste. [C+] (P) ^person-criterion
   - Claude's criterion (P29, P31). Zach, P30: "yea actually that cleans up the creation story of Glasgo". See [mitosis](mitosis.md) for the open personhood question.
 
+## Tentative
+
+- They'd be only vaguely unicellular, with organelles that are more like full cells (Zach: "idk really what im talking about"). [Z?] (Q)
+  - Superseded in detail by [^syncytium](#^syncytium) (P24).
+
 ## Unconfirmed
 
 ### Syncytium precedents (Claude, P25)
@@ -53,6 +58,14 @@ A Giglian is [a syncytium](#^syncytium): one cell with many nuclei, replacing th
 - Pre-split mixing is how both halves get a full set of nuclear types: canon's "coalesce back toward a blob, which mixes the substrate a bit" ([mitosis](mitosis.md)); it also explains how one half can get both arms and the other both legs. [C] (P)
 - An uncontrolled split skips the mixing, so the pieces lack essential types and can't sustain themselves (see [dissolution](dissolution-and-death.md)). [C] (P)
 - Even with careful mixing, each half's share of each type's variants is a sample, so lineages drift apart as the population grows and selection acts on the mixes. [C] (P)
+
+### From the DeepSeek chat (DeepSeek, Q)
+
+- Asexual cells reset Muller's ratchet without sex: polyploidy with gene conversion, amitosis (models show it can slow damage accumulation by up to 90%), and chromatin extrusion in *Amoeba proteus* (Q11). [C] (Q)
+- Real giant syncytia: *Caulerpa* grows up to 3 meters long as a single cell, xenophyophores reach the size of a human hand, and *Physarum*'s nuclei are heterogeneous, expressing different genes as "mobile processors" (Q11). [C] (Q)
+- High polyploidy and gene conversion: each nucleus holds many backup copies, so local mutations are corrected by the community of nuclei around it (Q11). [C] (Q)
+- "Planet-spanning" was a figure of speech DeepSeek retracted; a planet-scale entity would have to be a colony of semi-autonomous units, not one cell (Q11, Q13). [C] (Q)
+- Kin-recognition-like mechanisms could let the body tell self tissue from grafts, symbionts or invaders: a bioelectric self-identity maintained by the plexus (Q29). [C] (Q)
 
 ## Open questions
 

@@ -130,3 +130,25 @@
 ## [2026-11-09] lint | changed pages after chat O ingest
 - 0 evidence errors, 0 unreferenced raw files; fidelity suspects are review and resolution dates only
 - check_evidence.py still fails on the system Python 3.9 (`str | None` annotation); ran it with postponed annotations. Reported, not fixed
+
+## [2026-11-15] ingest | Chat P "DeepSeek review: perceptual clock, syncytium and Glasgo's botched split" (Claude Code session)
+- Disposition: Update (session wrap-up; drafted on session/2026-11-12-P, verified, Zach accepted all proposed answers)
+- Raw: raw/chats/2026-11-12-chat-P.md (turns P0–P47)
+- New pages: biology/time-perception (draft), biology/syncytium-and-nuclei (draft)
+- Updated: body-and-growth, mitosis, dissolution-and-death, fusion, organs, phonology, doctrine-camps (stub → draft), government-and-founder, state-repression, resistance, premise-and-protagonist, endings, combat, public-works-and-entertainment, giglos-world; See Also in goap-architecture and ecology-and-evolution
+- Outdated blocks: "cells share one genome", "nerve-like cells", "identical genome / fictionally sped up" (body-and-growth); 11-day cycle lines (giglos-world)
+- Closed [OPEN] (J) day–night cycle question (P16); (A) personhood question kept open until the [C+] criterion is confirmed
+- Meta: sources adds P and Q; rejected-ideas rows 41–50 (row 50: the (B) reintegrate ending, now [X])
+- No new tensions; row 31 (far orbit) revisited knowingly by Zach, kept as history
+
+## [2026-11-15] ingest | Chat Q "DeepSeek: Giglian speculative biology" (external, DeepSeek)
+- Disposition: Update (plan in the chat P proposal, approved by Zach)
+- Raw: raw/chats/2026-11-12-chat-Q.md (DeepSeek's own markdown export, byte-for-byte; turns Q0–Q41)
+- Tagging: DeepSeek proposals [C] (Zach, P0); Zach's lines [Z?], except Q30 (Giglians sapient, plants not) and Q36 (no human interaction) as [Z]
+- body-and-growth +6 [Z?], +19 [C]; time-perception +5 [Z?], +10 [C]; syncytium-and-nuclei +1 [Z?], +5 [C]; ecology-and-evolution +1 [Z], +2 [Z?], +5 [C]; medicine-and-drugs +2 [C]; fusion +1 [C]; project/overview +1 [Z]
+- Skipped: Q lines restating canon (foam circulation, 11-day cycle, finite library); DeepSeek's central brain/hub and D = F constraint already [X] (rows 44–45)
+- No new tensions
+
+## [2026-11-15] lint | changed pages after chats P and Q
+- 0 evidence errors, 0 unreferenced raw files; 31 fidelity suspects, all review and resolution dates (2 new: the row-50 change date and the (J) resolution date)
+

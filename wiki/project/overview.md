@@ -1,8 +1,8 @@
 # Project Overview
 
-> Sources: Giglos Wiki Source, 2026-10-29
-> Raw: [Giglos Wiki Source § Project overview and status](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Project%20overview%20and%20status); [Chat A transcript](../../raw/chats/2026-09-23-chat-A.md); [Chat B transcript](../../raw/chats/2026-10-05-chat-B.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat G transcript](../../raw/chats/2026-10-27-chat-G.md)
-> Updated: 2026-10-29
+> Sources: Giglos Wiki Source, 2026-10-29; Chat Q (DeepSeek) transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § Project overview and status](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Project%20overview%20and%20status); [Chat A transcript](../../raw/chats/2026-09-23-chat-A.md); [Chat B transcript](../../raw/chats/2026-10-05-chat-B.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat G transcript](../../raw/chats/2026-10-27-chat-G.md); [Chat Q transcript](../../raw/chats/2026-11-12-chat-Q.md)
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
@@ -35,6 +35,10 @@ Note for readers (untagged in the source, applies to all chats): Zach corrects C
 
 - Keeps systems deliberately decoupled, for example the skill-point economy is separate from the undecided dialogue and skill-check system. [Z] (B)
 - Notes the setting is an unintentionally cartoonish take on human positivity, with implicit commentary on class hierarchy and mental health. [Z] (D)
+
+### Story perspective
+
+- There is no human interaction; all story takes place from the perspective of Giglians. [Z] (Q) ^no-humans
 
 ## Unconfirmed
 

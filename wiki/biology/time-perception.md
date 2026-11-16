@@ -28,6 +28,16 @@ Giglians perceive time on a [slowed perceptual clock](#^clock), which replaces t
 - If the clock comes from integration distance, bigger Giglians think more slowly; since they keep growing as long as they eat, old, large Giglians would have slower, deeper minds. [C+] (P) ^size-clock
   - Claude's idea (P9). Zach, P10: "3 is a neat idea, but i'm not set on it, im not rejecting it tho".
 
+## Tentative
+
+### From the DeepSeek chat (Zach, Q)
+
+- This lineage of life evolved to optimise the speed of morphogenesis. [Z?] (Q)
+- There's no reason they need to live at a human timescale: trees perceive time slower and they would too, because at the timescale of a plant, growth is action. [Z?] (Q)
+- The timescale helps a distributed network work: it gives more time for the equivalent of a neuron to fire and its neighbor to receive it, with greater distance between them than neurons, so naturally it would be slower. [Z?] (Q)
+- To them, at their timescale, they feel suitably mobile and quick-witted and can move and grow at the desired rate, matching the cartoony idea of an amorphous person that can grow any shape, like Jake the Dog or Ditto; minutes or hours to us would feel like seconds to them. [Z?] (Q)
+- The 11-day number was decided while assuming beings at a human timescale, and the cycle was kept short so as not to mess up its evolutionary effect, one of many factors toward the human timescale. [Z?] (Q)
+
 ## Unconfirmed
 
 ### Physics and the fast world (Claude, P5–P9)
@@ -55,6 +65,19 @@ Giglians perceive time on a [slowed perceptual clock](#^clock), which replaces t
 - The D = F rule becomes D = 1.33 × F. [C] (P)
 - At F = 18 a 1 m drop takes about 0.03 subjective seconds, a 2-minute rollercoaster ride lasts about 7 subjective seconds, and a human-feeling walk is about 8 cm/s in real terms. [C] (P)
 - At F = 18 a syllable that feels like 0.2 s takes about 3.6 real seconds; speech canon only uses relative timing (pulse rate, an even beat), so nothing breaks. [C] (P)
+
+### From the DeepSeek chat (DeepSeek, Q)
+
+- In the frog experiments a brief stimulus (as short as one hour) triggers regeneration, but the tail still takes 7 to 14 days and limbs 45 days or more: fast trigger, slow build (Q5). [C] (Q)
+- Clocks would be circa-rotational, not circadian, and a morphogenetic program would be scheduled like a season: begin restructuring as darkness falls ("I'll begin the wing-form at next darkfall"), with the long night as a natural safe mode (Q7). [C] (Q)
+- Signaling speed and cognitive timescale trade off: larger, more widely spaced processing elements propagate more slowly, and the organism's timescale slows to match (Q31). [C] (Q)
+- Giglian thought as slow deliberation, a gradual crystallization; deep and integrative rather than fast and reactive; reshaping a limb is like writing a paragraph (Q31). [C] (Q)
+- Healy et al. 2013: perception of temporal information scales with body size and metabolic rate (critical flicker-fusion frequency) (Q33). [C] (Q)
+- Decouple two tempos: neural-cognitive tempo, set by F, and morphogenetic tempo, set by cell mechanics, ECM remodeling and fluid transport; the cartoony quality comes from unconstrained form, not speed (Q33). [C] (Q)
+- A long cycle doesn't force slow cognition, it fails to penalize it; what selects for speed is fast predators, fast social competition and fast manipulation (Q33). [C] (Q)
+- With no humans in the story, the Giglian clock is the only clock: the prose never translates, and "fast" and "slow" need vocabulary relative to Giglian norms (Q37). [C] (Q)
+- Plausible actual morphogenesis times: micro-adjustment minutes to ~2 hours; moderate reshape ~6–24 hours; major reshape ~2–7 days; full-body reorganization weeks (Q39). [C] (Q)
+- DeepSeek recommended D ≈ 24–30 for a cartoony "I'll grow that now" feel, with a dark phase of 12–15 days to host multi-day restructuring, and D ≈ 18–22 as a compromise (Q39). [C] (Q)
 
 ## Open questions
 

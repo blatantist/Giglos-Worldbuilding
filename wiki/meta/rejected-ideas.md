@@ -7,7 +7,7 @@
 
 ## Overview
 
-Registry of [X] items. Check here before writing any new claim; a match gets flagged to Zach, not added. Rows 1–27 are seeded from the source table; rows 28–29 come from inline [X] lines and Zach's first-ingest decisions; rows 30–31 from Zach's chat J wrap-up answers; row 32 from chat L; row 33 from chat M; rows 34–39 from chat N; row 40 from chat O; rows 41–49 from chat P (row 44 and 45 originate in the DeepSeek chat, Q).
+Registry of [X] items. Check here before writing any new claim; a match gets flagged to Zach, not added. Rows 1–27 are seeded from the source table; rows 28–29 come from inline [X] lines and Zach's first-ingest decisions; rows 30–31 from Zach's chat J wrap-up answers; row 32 from chat L; row 33 from chat M; rows 34–39 from chat N; row 40 from chat O; rows 41–50 from chat P (row 44 and 45 originate in the DeepSeek chat, Q).
 
 ## Registry
 
@@ -62,6 +62,7 @@ Registry of [X] items. Check here before writing any new claim; a match gets fla
 | 47 | A new hand in about 15–30 subjective minutes (Claude, P9; agreed P10; was [C+]) | Around 10 minutes (P12) | (P) | replaced by Zach | [time-perception](../biology/time-perception.md) |
 | 48 | Hybrid: syncytial foam with a cellular frame and nerve net (Claude, P23; was [C]) | A full syncytium (P24) | (P) | replaced by Zach | [syncytium-and-nuclei](../biology/syncytium-and-nuclei.md) |
 | 49 | Multiple genomes for the ancestors only; modern Giglians single-genome, policed by allorecognition (Claude, P27; was [C]) | Modern multi-genome syncytium that tells good nuclei from cheaters (P28) | (P) | replaced by Zach | [syncytium-and-nuclei](../biology/syncytium-and-nuclei.md) |
+| 50 | Possible ending: reintegrate with the leader's half (Claude, B; was [C]) | Not a good ending (P38); re-fusion becomes the opposition party's goal (P40) | (B, P) | rejected by Zach | [endings](../game/endings.md) |
 
 ## See Also
 

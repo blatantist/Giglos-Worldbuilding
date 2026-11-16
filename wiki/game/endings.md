@@ -17,8 +17,6 @@ Stub. What exists elsewhere: revolution and peaceful council routes ([resistance
 ## Unconfirmed
 
 - Possible ending: merge the cast-offs. [C] (B)
-- Possible ending: reintegrate with the leader's half. [C] (B)
-  - Zach, chat P (P38, P40): not a good ending; it is the opposition party's goal. Whether this line becomes [X] or stays as a bad ending is asked at the chat P wrap-up.
 - Possible ending: become the next leader. [C] (B)
 - Possible ending: dismantle the city. [C] (B)
 - Re-fusing would put Glasgo's ability back under the memory and resolve that built the bureaucracy, letting the fascist half win by absorbing the other (the humanity versus fascist resolve axis). [C] (P)
@@ -28,6 +26,10 @@ Stub. What exists elsewhere: revolution and peaceful council routes ([resistance
 - Endings list. Stub. [OPEN] (source stub list)
 - Missing: ending list and conditions. [OPEN] (source stub list)
 - Is being captured and re-fused a bad ending or game-over state, or something the player can escape or reverse? [OPEN] (P)
+
+## History
+
+- Possible ending: reintegrate with the leader's half. [X] (B) (was [C], changed 2026-11-15) Reason: Zach, chat P: fusion to recreate the founder isn't a good ending (P38). Replaced by: the [opposition party's goal](../society/government-and-founder.md#^opposition) (P40); see [^refusion-bad](#^refusion-bad) and [rejected-ideas row 50](../meta/rejected-ideas.md).
 
 ## See Also
 

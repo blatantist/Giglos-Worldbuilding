@@ -100,6 +100,15 @@ Chat P reworked the base biology: a Giglian is [one syncytial cell with several 
 - Zach was unsure how "ungrowing" a developed part (hand, eye) would work, and floated cutting the part off (perhaps blocking nerves and shutting off flow) and regrowing. [Z?] (A)
 - For normal growth, you could fully regrow an amputated arm while asleep. [Z?] (P)
 
+### From the DeepSeek chat (Zach, Q)
+
+- The neural substrate is distributed throughout the body, kind of like a jellyfish, so there's no feedback-loop delay of a round trip through nerves to a remote brain, allowing fine-enough-grained control and feedback signals to make the exact bioelectric patterns that cause cells to differentiate specific ways. [Z?] (Q)
+- Real defined structure through cartilaginous supports and flexible joints that are held rigid by holding fluid pressure in porous tissue (asked as a question, Q14). [Z?] (Q)
+- Just because there's no example on Earth doesn't mean the cell can't still secrete material that forms structure. [Z?] (Q)
+- The secretion is controlled by bioelectric signaling as well. [Z?] (Q)
+- Because the neural substrate is a distributed network, it can control local bodily secretion the way vertebrate brains more directly control secretion in the brain, rather than the way the vertebrate body reacts on its own, unattended by the brain. [Z?] (Q)
+- A complex enough distributed network can still work for a sapient being. [Z?] (Q)
+
 ## Unconfirmed
 
 - Claude described salamander blastema regrowth and dedifferentiation, and noted cut nerves block regeneration in newts. [C] (A)
@@ -124,6 +133,29 @@ Chat P reworked the base biology: a Giglian is [one syncytial cell with several 
 - Flow-shaping only stretches the gel network, so local skill survives; differentiation rebuilds it and might cost skill, like the split costing the tailor their sewing skill. [C] (P)
 - At mm spacing a 60 kg Giglian has at most tens of millions of nodes, against a human brain's 86 billion neurons, so each node computes roughly like a cortical column, a sub-mm unit with thousands of neurons. [C] (P)
 - Splitting halves the nodes, matching the loss of about half the memories and skill; growing adds nodes, so a large, well-fed Giglian has a bigger mind. [C] (P)
+
+### From the DeepSeek chat (DeepSeek, Q)
+
+- Large-scale restructuring is energy-intensive, so Giglians would need a torpor or "safe mode" for it, and a safe place to reshape (Q1). [C] (Q)
+- After a major restructuring there would be a period of "sensory calibration" to learn to interpret the new inputs (Q1). [C] (Q)
+- If "will" is an instinctual, somatic knowing, it could produce psychosomatic disorders, where mental state unconsciously drives maladaptive morphological changes (Q1, Q3). [C] (Q)
+- The distributed plexus's real gain is parallelism and local feedback, not beating conduction delay: morphogenesis takes minutes to days, while a nerve round trip in a 1–2 m body adds milliseconds (Q3). [C] (Q)
+- The plexus works as a morphogenetic coprocessor: it sets bioelectric boundary conditions and lets the tissue self-organize into one of the "library" attractors, so it needs no neuron per cell (Q3). [C] (Q)
+- Neural tissue must itself remodel: if a hand becomes a wing, its neurons and sensory endings must be preserved, retracted or regenerated, or the Giglian loses control of the structure it is building (Q3). [C] (Q)
+- "At will" should mean "at intent, with latency" (Q3). [C] (Q)
+- The body schema is a negotiated consensus between the self and the distributed network, with possible conflicts between what the will wants and what local regions are willing to execute (Q3). [C] (Q)
+  - DeepSeek framed this as a "central self" over local ganglia; a central brain is rejected ([rejected-ideas row 45](../meta/rejected-ideas.md)).
+- A syncytium gets defined structure from four systems: secreted ECM as the skeleton (cartilage-like rods, joint capsules, pressure-limiting sheaths), hydrostatic pressure in porous tissue, cytoskeletal contractile domains, and bioelectric and nuclear control domains (Q15). [C] (Q)
+- Hand-to-wing sequence: mark the limb's bioelectric address, partly lyse ECM at the joints, reorient fibers into a spar-and-membrane pattern, inflate porous compartments to tension the membrane, cross-link the leading edge; over hours to days (Q15). [C] (Q)
+- Supports must be remodelable ECM, not permanent bone, and pressure containment needs collagen-like wrappings and valves (Q15). [C] (Q)
+- Hydrostatic pressure handles compression; ECM straps and contractile domains handle tension and return force (Q15). [C] (Q)
+- Secreted structure has single-cell and syncytial precedents (foraminifera shells, radiolarian and diatom silica, *Caulerpa*, *Physarum* fruiting bodies, biofilm matrices); the hard parts are transport, patterning and remodeling, not secretion itself (Q17). [C] (Q)
+- With the foam as circulation, it carries ECM precursors and waste during remodeling and is pressurized regionally for support; failure modes include dead zones, blowouts and "foam congestion" (Q19). [C] (Q)
+- Bioelectric secretion: local depolarization → Ca²⁺ influx through voltage-gated channels → exocytosis of ECM precursors, enzymes or signals (Q21). [C] (Q)
+- "Direct control" means local reflex loops under set points, not conscious micromanagement: a Giglian thinks "stiffen this joint" and local circuits handle the secretory details (Q23). [C] (Q)
+- Local domains could conflict, one secreting stiff ECM while another secretes lytic enzymes, causing morphogenetic errors (Q23). [C] (Q)
+- Failure modes: pressure-seal failure → limb collapse; ECM remodeling error → locked joint; a local controller stuck "on" → morphogenetic tumor; misregulated lytic secretion → spontaneous tissue dissolution (Q15, Q21, Q23). [C] (Q)
+- The substrate should be described as neural-like or neurosecretory syncytial circuitry, not literal neurons (Q25). [C] (Q)
 
 ## Open questions
 

@@ -1,7 +1,7 @@
 # Fusion (Merging)
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat M transcript, 2026-11-04; Chat P transcript, 2026-11-12
-> Raw: [Giglos Wiki Source § Mitosis, fusion, dissolution and death](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Mitosis%2C%20fusion%2C%20dissolution%20and%20death); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md)
+> Sources: Giglos Wiki Source, 2026-10-29; Chat M transcript, 2026-11-04; Chat P transcript, 2026-11-12; Chat Q (DeepSeek) transcript, 2026-11-12
+> Raw: [Giglos Wiki Source § Mitosis, fusion, dissolution and death](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Mitosis%2C%20fusion%2C%20dissolution%20and%20death); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md); [Chat Q transcript](../../raw/chats/2026-11-12-chat-Q.md)
 > Updated: 2026-11-15
 > Kind: draft
 
@@ -33,6 +33,10 @@ Chat P: Zach set up [an opposition party that wants to capture Glasgo and force 
 - A polyploid syncytium can fix mutations internally (DeepSeek's gene conversion, Q11), and performance culling purges damaged nuclei, so fusion loses its role against Muller's ratchet. [C] (P)
 - Fusing two genetically different Giglians would briefly recreate the ancestral heterokaryon, and the next split would sort the nuclei into new mixes: the fungal parasexual cycle, a reason for fusion based on diversity rather than mutation repair. [C] (P)
 - The opposition party's forced re-fusion gives fusion its strongest story reason so far: an antagonist's tool and a loss state, not a good ending. [C] (P)
+
+### From the DeepSeek chat (DeepSeek, Q)
+
+- Make the ambivalence about fusion canon: some Giglian cultures practice it, others view it as monstrous (Q9). [C] (Q)
 
 ## Open questions
 

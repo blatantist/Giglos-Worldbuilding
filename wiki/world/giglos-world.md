@@ -348,7 +348,6 @@ Detail deferred to late polish passes ([deferral](#^weather-deferred)).
 - Moon habitability: not answered. [OPEN] (source stub list)
 - Missing: planet vs moon vs city naming, astronomy, geography, climate, water cycle. [OPEN] (source stub list)
 - Are there eclipse seasons? [OPEN] (J)
-- Should Giglians have a day–night cycle their bodies are built around, or a mild one that stays in the background? [OPEN] (J)
 - With the shepherds visible from Giglos, does "third moon" count only the large moons? [OPEN] (O)
 - Redo the unconfirmed numbers built on an 11-day orbit (chats J and O: orbit distances, ring views per orbit, eclipse spacing) for a 24-day orbit. [OPEN] (P)
 
@@ -357,6 +356,8 @@ Detail deferred to late polish passes ([deferral](#^weather-deferred)).
 - Sideways moon orbit: the moon's orbit "perpendicular to normal, so the ring is tangent to the planet orbit" ("idk if those are the right words"), so that as the planet orbits, it never eclipses the sun from the moon. [X] (J) (was [Z?], changed 2026-10-30) Reason: Zach later read "tangent" as an orbit around a meridian line and went equatorial (J19), then settled the 30°-tilted planet (J21). Replaced by: the [equatorial orbit](#^equatorial) around a [planet rotated 30 degrees](#^planet-tilt-30). See [rejected-ideas row 30](../meta/rejected-ideas.md).
 - Far orbit: with a far orbit the shadow cone is small and the moon is mostly in sun, and it rotates with the orbit under tidal lock; asked whether that gives enough sides of the moon illumination. [X] (J) (was [Z?], changed 2026-10-30) Reason: superseded by the 11-day cycle and ~11-day moon orbit (J11, J14). Replaced by: the [11 day total cycle](#^eleven-day) and ~11 day moon orbit. See [rejected-ideas row 31](../meta/rejected-ideas.md).
 - A brown or small red dwarf as the host instead of a planet: around Jupiter-sized, a red dwarf gives off light, and planets could sit between it and the main star ("this idea is totally unnecessary, but it's cool"). [X] (O) Reason: "even tho they can be the right size, theyre still higher mass" (O8), then "nah drop it" (O10). Replaced by: the existing planet, unchanged. See [rejected-ideas row 40](../meta/rejected-ideas.md).
+- Should Giglians have a day–night cycle their bodies are built around, or a mild one that stays in the background? [OPEN] (J)
+  - Resolved 2026-11-15: see [body and growth ^night-growth](../biology/body-and-growth.md#^night-growth) and [mitosis ^post-split-coma](../biology/mitosis.md#^post-split-coma) (P16).
 - Is Giglos tidally locked? If so, the orbit length sets how long day and night are. [OPEN] (J)
   - Resolved 2026-10-30: see [^tidal-lock](#^tidal-lock) (J26).
 - How long a day and night should Giglians have? [OPEN] (J)
