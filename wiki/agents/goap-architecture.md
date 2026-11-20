@@ -1,13 +1,15 @@
 # GOAP Agent Architecture
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat H "Wiki planning and agent design follow-up", 2026-10-29
-> Raw: [Giglos Wiki Source § GOAP agent architecture](../../raw/giglos/2026-10-29-giglos-wiki-source.md#GOAP%20agent%20architecture); [Chat G transcript](../../raw/chats/2026-10-27-chat-G.md); [Chat H transcript](../../raw/chats/2026-10-29-chat-H.md); [Chat I transcript](../../raw/chats/2026-10-07-chat-I.md)
-> Updated: 2026-10-29
+> Sources: Giglos Wiki Source, 2026-10-29; Chat H "Wiki planning and agent design follow-up", 2026-10-29; Chat R transcript, 2026-11-15
+> Raw: [Giglos Wiki Source § GOAP agent architecture](../../raw/giglos/2026-10-29-giglos-wiki-source.md#GOAP%20agent%20architecture); [Chat G transcript](../../raw/chats/2026-10-27-chat-G.md); [Chat H transcript](../../raw/chats/2026-10-29-chat-H.md); [Chat I transcript](../../raw/chats/2026-10-07-chat-I.md); [Chat R transcript](../../raw/chats/2026-11-15-chat-R.md)
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
 
 The core bet ([C+], Claude's framing that Zach built on): [every agent runs the same GOAP code over its own state](#^core-bet), speech acts are ordinary planner actions, and text is only a renderer. [All agents share one architecture](#^identical); [status derives from several sources](#^status), weighed by [each observer's stake](#^stake). [Beliefs come from observation or trusted sources](#^beliefs), and memory is [sparse gist](#^gist) that is [hierarchical and consolidates upward](#^hier-memory) (chat H). Whether memory and the forward model are one store is open.
+
+Chat R: Laing's levels of interpersonal perception could be [each agent's beliefs about other agents](#^laing-goap) ([C+]); Zach's own model is on [moral philosophy](../project/moral-philosophy.md#^three-views).
 
 ## Canon
 
@@ -34,6 +36,11 @@ Cross-link (rejected-ideas row 24, refined): the stake-weighting claim above and
 - Everything an agent believes comes from real observation or a trusted source; that is how their "brain" works. [Z] (G) ^beliefs
 - Memory is not an exact event log. It is sparse, storing what higher-order goal abstraction noticed (which goals were satisfied, what information toward goals was gained), so agents know notable things happened but not the detailed steps; gaps are filled by prediction and confabulation from priors. [Z] (G) ^gist
 - Memory is hierarchical. The lower layers (action, procedural memory of what happened) hold immediate, precise memory. Over time memory propagates up and consolidates, so the precise detail fades into the higher, more abstract levels' interpretation, at whatever goal level and timescale. [Z] (H) (refines the sparse-gist claim above) ^hier-memory
+
+### Interpersonal perception (R15–R17)
+
+- Laing's levels could slot straight into the GOAP NPC design, as each agent's beliefs about other agents. [C+] (R) ^laing-goap
+  - Claude (R15); Zach (R16): "oh thats so true". Zach's three views: [moral philosophy ^three-views](../project/moral-philosophy.md#^three-views).
 
 ## Unconfirmed
 
@@ -62,6 +69,17 @@ Cross-link (rejected-ideas row 24, refined): the stake-weighting claim above and
 - Consolidation of repeated episodes into general beliefs. [C] (G)
 - Where memory consolidates into higher levels, each level's memory may double as that level's prior for prediction, making memory and forward model one hierarchy. [C] (H) Bears on the [one-store-or-two question](#^one-store); not resolved.
 
+### Interpersonal perception (from chat R, Claude)
+
+- Each agent holds its view of itself once, and per known agent: its view of them, its view of their view of it, and its view of their view of themselves. [C] (R)
+- A per-relationship trust weight (how much the agent values that person's trust); planned actions are costed by predicted damage to "their view of me", scaled by that weight, so betrayal is expensive inside the trust circle and cheap outside it with no "don't steal" rule; out-group theft can be licensed by a group belief. [C] (R)
+- The worldview-affirming goal could include self-verification, keeping "their view of me" matched to "my view of me", so there is one goal rather than a separate moral system. [C] (R)
+- Contempt asserts a view of the listener that contradicts their self-view, a mechanism for the [Z] [content-and-delivery reaction](reflection-and-persuasion.md#^reaction); respectful disagreement attacks the claim and leaves the self-view intact. [C] (R)
+- For inner-ring agents doctrine is part of their view of themselves, so attacking doctrine attacks the self: a mechanical reason the stealth path is needed. [C] (R)
+- Full Laing depth only for the close circle, only "my view of you" for acquaintances (level of detail). [C] (R)
+- Bears on the open player questions: trust accumulating could be the trust weight plus a record of how well views have matched; a lie deliberately plants a false "their view of me", which costs the liar unless the relationship isn't valued. [C] (R)
+- After a split, the doctrine camp decides whether relationship data transfers to a daughter as "mine" or "theirs". [C] (R)
+
 ## Open questions
 
 - Is the forward model the same store as consolidated memory, or separate? (last open thread) [OPEN] (G) ^one-store
@@ -84,4 +102,5 @@ Cross-link (rejected-ideas row 24, refined): the stake-weighting claim above and
 - [Player agent and dialogue](../game/player-agent-and-dialogue.md)
 - [Resistance](../society/resistance.md)
 - [Prior art](../project/prior-art.md)
+- [Moral philosophy](../project/moral-philosophy.md)
 - [Body and growth: neural network](../biology/body-and-growth.md#^no-central-brain) (the Giglian network has the same hierarchical shape)

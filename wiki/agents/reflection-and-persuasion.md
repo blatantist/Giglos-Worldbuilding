@@ -87,3 +87,4 @@ Cross-link (rejected-ideas row 24, refined): this claim stands, refined by the [
 - [Resistance](../society/resistance.md)
 - [Player agent and dialogue](../game/player-agent-and-dialogue.md)
 - [Identity doctrines](../society/identity-doctrines.md)
+- [Moral philosophy](../project/moral-philosophy.md)

@@ -1,13 +1,13 @@
 # Rejected Ideas
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat H "Wiki planning and agent design follow-up", 2026-10-29; Chat J transcript, 2026-10-30; Chat L transcript, 2026-11-02; Chat M transcript, 2026-11-04; Chat N transcript, 2026-11-07; Chat O transcript, 2026-11-09; Chat P transcript, 2026-11-12; Chat Q (DeepSeek) transcript, 2026-11-12
-> Raw: [Giglos Wiki Source § Rejected or superseded ideas](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Rejected%20or%20superseded%20ideas); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat G transcript](../../raw/chats/2026-10-27-chat-G.md); [Chat H transcript](../../raw/chats/2026-10-29-chat-H.md); [Chat J transcript](../../raw/chats/2026-10-30-chat-J.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat O transcript](../../raw/chats/2026-11-09-chat-O.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md); [Chat Q transcript](../../raw/chats/2026-11-12-chat-Q.md)
+> Sources: Giglos Wiki Source, 2026-10-29; Chat H "Wiki planning and agent design follow-up", 2026-10-29; Chat J transcript, 2026-10-30; Chat L transcript, 2026-11-02; Chat M transcript, 2026-11-04; Chat N transcript, 2026-11-07; Chat O transcript, 2026-11-09; Chat P transcript, 2026-11-12; Chat Q (DeepSeek) transcript, 2026-11-12; Chat R transcript, 2026-11-15
+> Raw: [Giglos Wiki Source § Rejected or superseded ideas](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Rejected%20or%20superseded%20ideas); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat G transcript](../../raw/chats/2026-10-27-chat-G.md); [Chat H transcript](../../raw/chats/2026-10-29-chat-H.md); [Chat J transcript](../../raw/chats/2026-10-30-chat-J.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat O transcript](../../raw/chats/2026-11-09-chat-O.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md); [Chat Q transcript](../../raw/chats/2026-11-12-chat-Q.md); [Chat R transcript](../../raw/chats/2026-11-15-chat-R.md)
 > Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
 
-Registry of [X] items. Check here before writing any new claim; a match gets flagged to Zach, not added. Rows 1–27 are seeded from the source table; rows 28–29 come from inline [X] lines and Zach's first-ingest decisions; rows 30–31 from Zach's chat J wrap-up answers; row 32 from chat L; row 33 from chat M; rows 34–39 from chat N; row 40 from chat O; rows 41–50 from chat P (row 44 and 45 originate in the DeepSeek chat, Q).
+Registry of [X] items. Check here before writing any new claim; a match gets flagged to Zach, not added. Rows 1–27 are seeded from the source table; rows 28–29 come from inline [X] lines and Zach's first-ingest decisions; rows 30–31 from Zach's chat J wrap-up answers; row 32 from chat L; row 33 from chat M; rows 34–39 from chat N; row 40 from chat O; rows 41–50 from chat P (row 44 and 45 originate in the DeepSeek chat, Q); rows 51–52 from chat R.
 
 ## Registry
 
@@ -63,6 +63,8 @@ Registry of [X] items. Check here before writing any new claim; a match gets fla
 | 48 | Hybrid: syncytial foam with a cellular frame and nerve net (Claude, P23; was [C]) | A full syncytium (P24) | (P) | replaced by Zach | [syncytium-and-nuclei](../biology/syncytium-and-nuclei.md) |
 | 49 | Multiple genomes for the ancestors only; modern Giglians single-genome, policed by allorecognition (Claude, P27; was [C]) | Modern multi-genome syncytium that tells good nuclei from cheaters (P28) | (P) | replaced by Zach | [syncytium-and-nuclei](../biology/syncytium-and-nuclei.md) |
 | 50 | Possible ending: reintegrate with the leader's half (Claude, B; was [C]) | Not a good ending (P38); re-fusion becomes the opposition party's goal (P40) | (B, P) | rejected by Zach | [endings](../game/endings.md) |
+| 51 | Contractarianism (Gauthier, Axelrod) as the match for Zach's trust-reasoning point (Claude, R7) | Not contractual: it follows from reasoning about someone whose trust you value, wanting them to keep a good image of you and not to offend them (Zach, R8) | (R) | rejected by Zach | [moral-philosophy](../project/moral-philosophy.md) |
+| 52 | The death-and-birth camp mourning or grieving a split (the "mourning" vocabulary in a [C] line, F; Claude's question, R21) | No grieving; a split is the normal reproduction cycle (Zach, R22) | (F, R) | rejected by Zach (Outdated block) | [identity-doctrines](../society/identity-doctrines.md) |
 
 ## See Also
 

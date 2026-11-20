@@ -1,7 +1,7 @@
 # Mitosis
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat N transcript, 2026-11-07; Chat P transcript, 2026-11-12
-> Raw: [Giglos Wiki Source § Mitosis, fusion, dissolution and death](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Mitosis%2C%20fusion%2C%20dissolution%20and%20death); [Chat A transcript](../../raw/chats/2026-09-23-chat-A.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md)
+> Sources: Giglos Wiki Source, 2026-10-29; Chat N transcript, 2026-11-07; Chat P transcript, 2026-11-12; Chat R transcript, 2026-11-15
+> Raw: [Giglos Wiki Source § Mitosis, fusion, dissolution and death](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Mitosis%2C%20fusion%2C%20dissolution%20and%20death); [Chat A transcript](../../raw/chats/2026-09-23-chat-A.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md); [Chat R transcript](../../raw/chats/2026-11-15-chat-R.md)
 > Updated: 2026-11-15
 > Kind: draft
 
@@ -10,6 +10,8 @@
 [One mechanism](#^one-mechanism), relaxing and re-holding pressure, underlies reproduction, depression and death. A split [needs a lot of food and intense concentration](#^requires), and the [psyche splits unevenly](#^psyche): a half keeps [about half the memories and loses about half the learned skill](#^half). Memory at a split is a recorded tension (T3). [Glasgo's split was deliberate and targeted](#^targeted), so it is not a tension with the half-and-half rule; [trimmed parts are usually thrown out](#^thrown-out).
 
 Chat P: after a split you are [probably comatose until you re-form into two](#^post-split-coma) ([Z?]); the coma Zach means is [a hibernative, energy-conserving one that leaves no memory](#^hibernative). How each doctrine reads that gap is on [doctrine camps](../society/doctrine-camps.md).
+
+Chat R: [a split costs about what a child does](#^cost); [underfed before the split, the halves can't support re-forming](#^underfed), and since the halves can't feed themselves in the coma, [only a well-fed split leaves each half enough to get through it](#^coma-reserves) (this rests on the [Z?] coma).
 
 ## Canon
 
@@ -39,6 +41,16 @@ Chat P: after a split you are [probably comatose until you re-form into two](#^p
 - The coma slightly bungles the idea that "once you split you just immediately start experience in each half", which is perceived doctrinally. [Z] (P)
   - Doctrinal readings of the coma: [doctrine camps](../society/doctrine-camps.md).
 
+### Cost of a split (R24–R30)
+
+- The cost would be similar to a child: the resources for food, education, etc., the cost of regrowing into two fully formed people from two halves. [Z] (R) ^cost
+- You could eat improperly before the mitose and get two halves that can't support the expensive process to reconstitute after the split. [Z] (R) ^underfed
+- Kind of like a premature baby: if a Giglian is underfed before mitosis, each half may not have the fuel to support itself. [Z] (R)
+- Because of the post-split coma to conserve energy to re-form, the halves would naturally not be able to feed themselves; if a well-fed Giglian mitoses, each half has enough to survive through the coma. [Z] (R) ^coma-reserves
+  - Rests on the [Z?] [^post-split-coma](#^post-split-coma).
+- Glasgo was a poor enough split to require nursing: [premise ^nursing](../game/premise-and-protagonist.md#^nursing).
+- Celebration, poor splits and forced splits: [identity doctrines ^celebration](../society/identity-doctrines.md#^celebration).
+
 ## Tentative
 
 - Trimming off bad parts surgically is probably a common thing. [Z?] (N)
@@ -58,12 +70,19 @@ Chat P: after a split you are [probably comatose until you re-form into two](#^p
 - In hibernating ground squirrels, neurons retract their dendrites and lose synapses during deep torpor, then rebuild them within hours of warming up; the post-split coma would be when the distributed substrate is torn down and rebuilt in two bodies, which explains where the half-memory, half-skill loss happens. [C] (P)
 - Degenerate mitosis could be the version where you never wake up. [C] (P)
 
+### From chat R (Claude)
+
+- A poorly fed split fails during regrowth, not at the split; with mitosis, depression and death as one mechanism differing in control and fuel, an underfed split sits partway toward degenerate mitosis: stunted halves, halves that slide into the low baseline, or at worst halves that keep splitting until they die. [C] (R)
+- An underfed split needs a carer to feed the halves from outside through the coma, like tube feeding in a neonatal ward; a well-off split gets that care, a poor one in the outskirts depends on whoever is around (a fit for [medicine and drugs](../society/medicine-and-drugs.md)). [C] (R)
+
 ## Open questions
 
 - At what size is a severed piece a person rather than inert tissue? [OPEN] (A)
   - Bears on Glasgo: the part trimmed from the long-unchanged founder tip was large enough to constitute a full being ([premise ^full-being](../game/premise-and-protagonist.md#^full-being)).
   - Candidate answer from chat P, [C+]: [syncytium ^person-criterion](syncytium-and-nuclei.md#^person-criterion) (a full set of nuclear types plus enough node network). Closure proposed at the chat P wrap-up.
 - Is the customary split age one norm, or by trade and lineage? [OPEN] (C)
+- How is a comatose half fed: through the pores with a nutrient medium, or by mass placed in contact with the body? [OPEN] (R)
+- Does the state treat the result of an underfed split as a crime, a welfare case, or nothing? [OPEN] (R)
 
 ## History
 
@@ -85,3 +104,4 @@ Chat P: after a split you are [probably comatose until you re-form into two](#^p
 - [Progression and skill points](../game/progression-and-skill-points.md)
 - [Syncytium and nuclei](syncytium-and-nuclei.md)
 - [Doctrine camps](../society/doctrine-camps.md)
+- [Medicine and drugs](../society/medicine-and-drugs.md)

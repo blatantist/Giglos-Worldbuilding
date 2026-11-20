@@ -1,7 +1,7 @@
 # Premise and Protagonist
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat N transcript, 2026-11-07; Chat P transcript, 2026-11-12
-> Raw: [Giglos Wiki Source § Game design: premise, protagonist, paths](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Game%20design%3A%20premise%2C%20protagonist%2C%20paths); [Chat B transcript](../../raw/chats/2026-10-05-chat-B.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md)
+> Sources: Giglos Wiki Source, 2026-10-29; Chat N transcript, 2026-11-07; Chat P transcript, 2026-11-12; Chat R transcript, 2026-11-15
+> Raw: [Giglos Wiki Source § Game design: premise, protagonist, paths](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Game%20design%3A%20premise%2C%20protagonist%2C%20paths); [Chat B transcript](../../raw/chats/2026-10-05-chat-B.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md); [Chat R transcript](../../raw/chats/2026-11-15-chat-R.md)
 > Updated: 2026-11-15
 > Kind: draft
 
@@ -49,6 +49,17 @@ Chat P explains why Glasgo survived as a person. A [routine purge just creates w
 - A record showing the staged protocol was skipped would make a natural codex entry or quest find, since it is evidence the regime made Glasgo itself. [C+] (P)
   - Claude (P35); Zach, P36: "yea absolutely, thered be a possible path to victory by uncovering the corruption/botch job". The victory path: [resistance ^botch-exposed](../society/resistance.md#^botch-exposed).
 
+### Glasgo as a poor split (R36)
+
+- Glasgo was certainly a poor enough split to require nursing. [Z] (R) ^nursing
+  - Fits the [Z] [^rehabilitated](#^rehabilitated) and the cost of an underfed split: [mitosis ^coma-reserves](../biology/mitosis.md#^coma-reserves).
+
+## Tentative
+
+- The purge of the founder was probably small enough mass relative to the rest of the founder ("insert commentary about elites being vacuous lol") that the elites thought it wouldn't form a person (due to the nuclear types), or at least that it would die of starvation during re-forming. [Z?] (R)
+  - Chat P's [C] line below says the purge "couldn't stay small" and took large regions; the two are consistent if "small" is relative to the founder's mass. Noted, not merged.
+- That could be a breach in oversight that allowed the revolutionaries to take the purge waste without suspicion. [Z?] (R)
+
 ## Unconfirmed
 
 - Reconcile: later lore says the original founder no longer exists and the Founder is a diluted lineage tip with memory but little skill, so the protagonist is half of that diluted ruler. [C] (C) (was [Z], retagged 2026-10-29 after transcript check) ^refine
@@ -71,11 +82,17 @@ Chat P explains why Glasgo survived as a person. A [routine purge just creates w
   - Zach, P34: "well idk it can be both".
 - Under the state's own succession rule ("fewest splits from the original"), the figurehead and Glasgo are each exactly one split from the old tip, so Glasgo's claim is equal; the tie-break, memory versus skill, is doctrinal. [C] (P)
 
+### From chat R (Claude)
+
+- Glasgo is a poor split in the reserve sense: too small to survive the coma alone, though it came from the richest being in the city; the revolutionaries' nursing was the outskirts version of neonatal care. [C] (R)
+- If purge waste is handled by low-status disposal workers, that is the revolutionaries' access route: no theft, just someone on the disposal crew. [C] (R)
+
 ## Open questions
 
 - Does the leader's half know the protagonist survived (cast aside vs hunted)? [OPEN] (B)
 - Where does the player start: loyal inside the middle rings, or already on the margins? What are the first ten minutes? [OPEN] (D)
 - Is the monk a witness to the founding massacre, or a cast-off piece of the founder? [OPEN] (C)
+- Who physically handles purge waste? [OPEN] (R)
 
 ## History
 
@@ -93,3 +110,4 @@ Chat P explains why Glasgo survived as a person. A [routine purge just creates w
 - [Codex and artbook](codex-and-artbook.md)
 - [Syncytium and nuclei](../biology/syncytium-and-nuclei.md)
 - [Doctrine camps](../society/doctrine-camps.md)
+- [Mitosis](../biology/mitosis.md)
