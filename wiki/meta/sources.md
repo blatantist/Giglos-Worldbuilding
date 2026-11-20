@@ -2,7 +2,7 @@
 
 > Sources: Giglos Wiki Source, 2026-10-29; Chat H "Wiki planning and agent design follow-up", 2026-10-29; Chat J transcript, 2026-10-30; Chat L transcript, 2026-11-02
 > Raw: [Giglos Wiki Source § Source chats](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Source%20chats%20%28chronological%29); [Chat A transcript](../../raw/chats/2026-09-23-chat-A.md); [Chat B transcript](../../raw/chats/2026-10-05-chat-B.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat G transcript](../../raw/chats/2026-10-27-chat-G.md); [Chat H transcript](../../raw/chats/2026-10-29-chat-H.md); [Chat I transcript](../../raw/chats/2026-10-07-chat-I.md); [Chat J transcript](../../raw/chats/2026-10-30-chat-J.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md)
-> Updated: 2026-11-04
+> Updated: 2026-11-15
 > Kind: draft
 
 ## Overview
@@ -29,6 +29,7 @@ Chat codes used in claim lines. Codes A–G and M1–M4 come from the source's c
 | O | [Shepherd moons and ring layout](../../raw/chats/2026-11-09-chat-O.md) (Claude Code session in this folder) | 2026-11-09 | Close-in ring held by two shepherd moons visible from Giglos, wide main ring inside, brown/red dwarf host dropped, little astronomy likely | yes |
 | P | [DeepSeek review: perceptual clock, syncytium and Glasgo's botched split](../../raw/chats/2026-11-12-chat-P.md) (Claude Code session in this folder) | 2026-11-12 | Perceptual clock F = 18 and 24-day cycle, fast world and falls, air ~3× Earth, no central brain, syncytium with specialized genomes, night growth and post-split coma, doctrine-camp readings, Glasgo's botched one-go split, true heir, re-fusion opposition party | yes |
 | Q | [DeepSeek: Giglian speculative biology](../../raw/chats/2026-11-12-chat-Q.md) (DeepSeek chat, external; every DeepSeek proposal tagged [C] per Zach, P0) | 2026-11-12 | Distributed plexus, plant timescale and slowdown factor, syncytium and Muller's ratchet, hydrostatic ECM structure, bioelectric secretion, plant-cognition papers, no humans in the story | yes |
+| R | [Moral philosophy, interpersonal perception and the cost of splitting](../../raw/chats/2026-11-15-chat-R.md) (Claude Code session in this folder) | 2026-11-15 | Zach's moral philosophy (no form of good, locally rational belief, trust circles, conception of self, offense), Laing's interpersonal perception and its GOAP fit, camp views of a friend's split, no grieving, split celebration and cost, underfed splits and the coma, Glasgo as a poor split | yes |
 
 Transcripts for A–J and L are in `raw/chats/` and are the primary sources. The compiled source in `raw/giglos/` is derived from them.
 

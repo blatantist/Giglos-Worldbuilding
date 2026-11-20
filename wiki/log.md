@@ -152,3 +152,15 @@
 ## [2026-11-15] lint | changed pages after chats P and Q
 - 0 evidence errors, 0 unreferenced raw files; 31 fidelity suspects, all review and resolution dates (2 new: the row-50 change date and the (J) resolution date)
 
+## [2026-11-20] ingest | Chat R "Moral philosophy, interpersonal perception and the cost of splitting" (Claude Code session)
+- Disposition: Update (session wrap-up; drafted on session/2026-11-15-R, verified; Zach (R38): "just finish wrapping", so the proposed answers to doubtful items were applied as drafted, listed in the draft commit's PROPOSAL.md)
+- Raw: raw/chats/2026-11-15-chat-R.md (turns R0–R39)
+- New page: project/moral-philosophy (draft): 16 [Z], 2 [C+], 12 [C], 1 [X]
+- Updated: goap-architecture (+1 [C+], +8 [C]), doctrine-camps (+7 [Z], +1 [Z?], +6 [C], +1 [OPEN]), identity-doctrines (+3 [Z], +1 [C], +1 [X], +1 [OPEN]), mitosis (+4 [Z], +2 [C], +2 [OPEN]), premise-and-protagonist (+1 [Z], +2 [Z?], +2 [C], +1 [OPEN]); See Also in reflection-and-persuasion
+- Outdated block: the (F) [C] "mourning-and-arrival vocabulary" line in identity-doctrines (mourning half contradicted, R22)
+- Meta: sources adds R; rejected-ideas rows 51 (contractarian framing) and 52 (death-and-birth camp mourning)
+- No new tensions; no [X] collisions; no [OPEN] closed
+
+## [2026-11-20] lint | changed pages after chat R ingest
+- 0 evidence errors, 0 unreferenced raw files; 32 fidelity suspects, all pre-existing (dates and earlier pages); links and block anchors in changed pages resolve
+- check_evidence.py still needs postponed annotations on the system Python 3.9. Reported, not fixed
