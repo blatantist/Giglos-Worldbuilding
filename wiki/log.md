@@ -164,3 +164,28 @@
 ## [2026-11-20] lint | changed pages after chat R ingest
 - 0 evidence errors, 0 unreferenced raw files; 32 fidelity suspects, all pre-existing (dates and earlier pages); links and block anchors in changed pages resolve
 - check_evidence.py still needs postponed annotations on the system Python 3.9. Reported, not fixed
+
+## [2026-11-24] ingest | Chats S, T, U, V (claude.ai export) and W (Google AI Mode PDF)
+- Disposition: Update (external ingest; plan shown and discussed in chat X, drafted with the chat X wrap-up on session/2026-11-24-X)
+- Raw: raw/chats/2026-11-19-chat-S.md; raw/chats/2026-11-20-chat-T.md; raw/chats/2026-11-20-chat-U.md; raw/chats/2026-11-21-chat-V.md (claude.ai data export of 2026-11-24, verbatim message text, final branch only); raw/chats/2026-11-22-chat-W.md (Google AI Mode page saved as PDF, text extracted with PDFKit and reformatted at Zach's request, word-for-word apart from page chrome; PDF not kept)
+- Tagging: W's Google proposals all [C] (Zach, X3, as for DeepSeek)
+- New page: agents/simulation-lod (draft)
+- Updated: communication-as-action, speech-act-schema (stub → draft), dialogue-interpreter, goap-architecture, reflection-and-persuasion, player-agent-and-dialogue, premise-and-protagonist, government-and-founder, monks-and-recordkeepers, moral-philosophy, prior-art, ecology-and-evolution, syncytium-and-nuclei, glossary (pronouns)
+- Outdated block: communication level of detail [C] (G), superseded in chat T
+- Disputed blocks: blackboard sharing (goap-architecture M2 line, player-agent C line) vs no shared blackboard (V8)
+
+## [2026-11-24] ingest | Chat X "Fusion politics, the hunt for Glasgo and the predictive interpreter" (Claude Code session)
+- Disposition: Update (session wrap-up; drafted on session/2026-11-24-X, verified; doubtful items answered by Zach, see the draft's PROPOSAL.md)
+- Raw: raw/chats/2026-11-24-chat-X.md (turns X0–X50)
+- Updated: fusion, ecology-and-evolution, government-and-founder, premise-and-protagonist, player-agent-and-dialogue, dialogue-interpreter, mitosis, syncytium-and-nuclei
+- Meta: sources adds S–X; tensions adds T11 (shared blackboards vs predicting each other's) and related evidence on T4 and T5; rejected-ideas rows 53–61
+- Not added: Claude's species-wide skill-donor point (X12, X14), an [X] collision with row 6
+- Zach's review: realizer neural-ness still undecided (note on dialogue-interpreter and T5); U24's last line is pasted Claude text; the [C+] pre-emptive strike line dropped in favor of the race Zach adopted (U72)
+
+## [2026-11-24] tag change | fusion ^boundary [C+] → [Z]
+- "Compatibility for fusion is the species boundary" promoted by Zach (X9), appended "(was [C+], promoted 2026-11-24)"
+- Rejected-ideas row 55: Zach's own T0 retry alert (was [Z?]) superseded by X48
+
+## [2026-11-24] lint | changed pages after chats S–X
+- 0 evidence errors, 0 unreferenced raw files; fidelity suspects all pre-existing (5 new quotes fixed to verbatim before publishing)
+- check_evidence.py still needs a newer Python than the system 3.9; ran with Homebrew python3. Reported, not fixed
