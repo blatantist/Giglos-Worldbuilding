@@ -1,13 +1,15 @@
 # Monks and Recordkeepers
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat L transcript, 2026-11-02
-> Raw: [Giglos Wiki Source § Religion, monks, recordkeepers, history, education](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Religion%2C%20monks%2C%20recordkeepers%2C%20history%2C%20education); [Giglos Wiki Source § Stub pages](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Stub%20pages%20%28little%20or%20no%20material%20yet%29); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md)
-> Updated: 2026-11-03
+> Sources: Giglos Wiki Source, 2026-10-29; Chat L transcript, 2026-11-02; Chat U "Hand-built GOAP agents with bounded search", 2026-11-20
+> Raw: [Giglos Wiki Source § Religion, monks, recordkeepers, history, education](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Religion%2C%20monks%2C%20recordkeepers%2C%20history%2C%20education); [Giglos Wiki Source § Stub pages](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Stub%20pages%20%28little%20or%20no%20material%20yet%29); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md); [Chat U transcript](../../raw/chats/2026-11-20-chat-U.md)
+> Updated: 2026-11-24
 > Kind: draft
 
 ## Overview
 
 [Monks live for centuries in solitude](#^monks), holding historical knowledge, and the player [meets one who remembers the time before the city](#^game-monk). [Recordkeepers also live longer than most](#^recordkeepers). Chat L adds tentative ([Z?]) ideas: monks may be the only ones who remember the city's settlement, and they practice a shape-holding dance martial art a player could learn.
+
+Chat U: [a recordkeeper compiled the suppressed corruption reports](government-and-founder.md#^compiled-report) that set off the founder's purge, and the party's hunt for the author failed.
 
 ## Canon
 
@@ -48,6 +50,11 @@
 - Forms named with the broad-root-plus-specifier grammar; a depressed or strained student physically cannot hold the forms. [C] (L)
 - The regime tolerates monks as harmless archivists; a combat tradition plus founder-era memory would make them a threat or a resource. [C] (L)
 - A skilled monk who can seal pores selectively and hold form is hard to kill with gas, smoke or drowning. [C] (L)
+
+### From chat U (Claude)
+
+- The recordkeeper norm: collecting information is protected, compiling it into an accusation crosses into acting, so the author worked quietly. [C] (U)
+- The cloisters could hide a recordkeeper, since monks get no visitors (Claude's speculation). [C] (U)
 
 ## Open questions
 

@@ -1,8 +1,8 @@
 # Glossary
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat N transcript, 2026-11-07
-> Raw: [Giglos Wiki Source § Glossary](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Glossary); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md)
-> Updated: 2026-11-07
+> Sources: Giglos Wiki Source, 2026-10-29; Chat N transcript, 2026-11-07; Chat U "Hand-built GOAP agents with bounded search", 2026-11-20
+> Raw: [Giglos Wiki Source § Glossary](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Glossary); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat U transcript](../../raw/chats/2026-11-20-chat-U.md)
+> Updated: 2026-11-24
 > Kind: draft
 
 ## Overview
@@ -34,6 +34,7 @@ Quick definitions for entity linking, copied from the source glossary. The sourc
 - **Joy**: Core moral tenet; outward-growing healthy baseline [Z] (source glossary). See [joy-and-mood](../society/joy-and-mood.md).
 - **Leaky**: Folk description of depression [Z] (source glossary). See [joy-and-mood](../society/joy-and-mood.md).
 - **Middle ring**: Managers of logistics; manage but do not own [Z] (source glossary). See [the-city](../society/the-city.md).
+- **Pronouns**: they/them for Giglians, because they are biologically asexual; it/its for the agent architecture in the general sense, before adding the world and lore [Z] (U). See [goap-architecture](../agents/goap-architecture.md).
 - **Purge by mitose**: State extraction of dissent into a disposable half [C+] (source glossary). See [state-repression](../society/state-repression.md).
 - **Shadow agent**: The player's GOAP agent that never acts, scored against the human [Z] concept, [C] label (source glossary). See [player-agent-and-dialogue](../game/player-agent-and-dialogue.md).
 - **Skill transplant / harvest**: Ruler fuses with a skilled donor then splits off the waste half [Z] (source glossary). See [state-repression](../society/state-repression.md).

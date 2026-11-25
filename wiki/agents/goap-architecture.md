@@ -1,8 +1,8 @@
 # GOAP Agent Architecture
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat H "Wiki planning and agent design follow-up", 2026-10-29; Chat R transcript, 2026-11-15
-> Raw: [Giglos Wiki Source § GOAP agent architecture](../../raw/giglos/2026-10-29-giglos-wiki-source.md#GOAP%20agent%20architecture); [Chat G transcript](../../raw/chats/2026-10-27-chat-G.md); [Chat H transcript](../../raw/chats/2026-10-29-chat-H.md); [Chat I transcript](../../raw/chats/2026-10-07-chat-I.md); [Chat R transcript](../../raw/chats/2026-11-15-chat-R.md)
-> Updated: 2026-11-15
+> Sources: Giglos Wiki Source, 2026-10-29; Chat H "Wiki planning and agent design follow-up", 2026-10-29; Chat R transcript, 2026-11-15; Chat U "Hand-built GOAP agents with bounded search", 2026-11-20; Chat V "Agent communication languages and speech act theory", 2026-11-21
+> Raw: [Giglos Wiki Source § GOAP agent architecture](../../raw/giglos/2026-10-29-giglos-wiki-source.md#GOAP%20agent%20architecture); [Chat G transcript](../../raw/chats/2026-10-27-chat-G.md); [Chat H transcript](../../raw/chats/2026-10-29-chat-H.md); [Chat I transcript](../../raw/chats/2026-10-07-chat-I.md); [Chat R transcript](../../raw/chats/2026-11-15-chat-R.md); [Chat U transcript](../../raw/chats/2026-11-20-chat-U.md); [Chat V transcript](../../raw/chats/2026-11-21-chat-V.md)
+> Updated: 2026-11-24
 > Kind: draft
 
 ## Overview
@@ -11,6 +11,8 @@ The core bet ([C+], Claude's framing that Zach built on): [every agent runs the 
 
 Chat R: Laing's levels of interpersonal perception could be [each agent's beliefs about other agents](#^laing-goap) ([C+]); Zach's own model is on [moral philosophy](../project/moral-philosophy.md#^three-views).
 
+Chats U and V: [agents don't share a blackboard; they predict each other's](#^no-blackboard), which conflicts with the earlier blackboard-sharing lines (T11, unresolved). Search is [bounded and escalates to asking](#^bounded-search). Whether hand-built agents could beat learned ones at real-world tasks is a tentative [Z?] question.
+
 ## Canon
 
 - The core bet: every agent runs the same GOAP code over its own state, speech acts are ordinary planner actions, and text or audio is only a renderer that never feeds back into the simulation. [C+] (G, M2) (was [Z], retagged 2026-10-29 after transcript check) ^core-bet
@@ -18,6 +20,7 @@ Chat R: Laing's levels of interpersonal perception could be [each agent's belief
 ### Foundations
 
 - GOAP-based game AI with inter-agent blackboard sharing that enables emergent cooperative behavior. LGOAP adds long-horizon plan influence. [Z] (M2)
+  > **Status: Disputed**: vs [^no-blackboard](#^no-blackboard) (V8). See [tensions T11](../meta/tensions.md).
 - Framed as a handwritten symbolic approximation of abstract goal-directed reasoning: emergent but interpretable. [Z] (M2)
 - Was on hiatus; active again as of late October 2026. [Z] (M2)
 - Decided against using Jev (his separate decision model over up to 255 labeled options) as a chooser inside GOAP; instead, everything runs on confidence values inside the GOAP system. [Z] (G)
@@ -41,6 +44,23 @@ Cross-link (rejected-ideas row 24, refined): the stake-weighting claim above and
 
 - Laing's levels could slot straight into the GOAP NPC design, as each agent's beliefs about other agents. [C+] (R) ^laing-goap
   - Claude (R15); Zach (R16): "oh thats so true". Zach's three views: [moral philosophy ^three-views](../project/moral-philosophy.md#^three-views).
+
+### No shared blackboard (V4–V8)
+
+- Agents don't share a blackboard; they predict each other's, following Laing's levels. [Z] (V) ^no-blackboard
+  > **Status: Disputed**: vs blackboard sharing in [Foundations](#foundations) (M2) and [player agent](../game/player-agent-and-dialogue.md) (C). See [tensions T11](../meta/tensions.md).
+- Social acts that change agent state call for complex agent state, and GOAP is an existing, well-known method to give agents complex state. [Z] (V)
+
+### Search and hallucination (U0)
+
+- GOAP-like agents infer positions from a direct chain of evidence, so hallucination is impossible; the closest thing is an intentional search state, the analog of blindly searching for the key. [Z] (U)
+- Searching is the best choice only if the search is bounded, like knowing the key is in a certain area, building or room. Larger areas are permitted with patience: search the obvious spots where a cache might be, then the stores around the plaza, then ask if they have it or know the whereabouts. For many, asking someone who probably knows is the first choice. [Z] (U) ^bounded-search
+
+## Tentative
+
+- Hand-built agents could excel at agentic tasks more than natural language or code generation while still interacting with humans through the realizer and encoder: the final act (moving a robot arm to pick up a ball) broken into steps that result in exactly computed motor control, rather than motor control inferred directly by a trained network. [Z?] (U)
+  - Posed as a question (U0).
+- Patience implies a timer, but Zach doesn't think that is necessary much, "tho maybe useful for shallow agents with less inference capacity". [Z?] (U)
 
 ## Unconfirmed
 
@@ -80,11 +100,25 @@ Cross-link (rejected-ideas row 24, refined): the stake-weighting claim above and
 - Bears on the open player questions: trust accumulating could be the trust weight plus a record of how well views have matched; a lie deliberately plants a false "their view of me", which costs the liar unless the relationship isn't valued. [C] (R)
 - After a split, the doctrine camp decides whether relationship data transfers to a daughter as "mine" or "theirs". [C] (R)
 
+### From chat U (Claude)
+
+- Hallucination moves to the boundaries, perception and language encoding: unsupported claims are impossible and wrong-but-sourced claims are recoverable. [C] (U)
+- Check search spots in order of probability over cost; patience falls out of comparing the cheapest remaining search with asking, replanning or abandoning. [C] (U)
+- One nested belief store covers Laing's levels, with the subject a fact, an agent or the self; the default metaperspective copies the direct one and is stored only when it differs, each nested belief keeps its own provenance, and speech acts are defined by which slot they target. [C] (U)
+- A debug inspector could measure how far each agent's slot 3 is from the other's actual slot 1. [C] (U)
+
+### From chat V (Claude)
+
+- With no shared blackboard, the fitting prior art is plan recognition as planning (Ramirez and Geffner), inverse planning (Baker, Tenenbaum), PsychSim and Thespian, the Recursive Modeling Method and I-POMDPs, and Rational Speech Act models; plan intersection is an engine-side signal that still changes behavior through depth. [C] (V)
+- Classic GOAP assumes a flat world with complete knowledge; nested Laing slots make the state recursive, where epistemic planning (Bolander) is the nearest prior art. [C] (V)
+
 ## Open questions
 
 - Is the forward model the same store as consolidated memory, or separate? (last open thread) [OPEN] (G) ^one-store
 - Does the lineage prior on status decay as recognition accumulates? [OPEN] (G)
 - Do agents track the original source of testimony or only the immediate teller (echo chambers)? [OPEN] (G)
+
+- Does Giglian self-perception have a level humans lack: a daughter's "memory of your view of who I used to be", her own metaperspective or an inherited one? [OPEN] (U)
 
 ## History
 
@@ -104,3 +138,5 @@ Cross-link (rejected-ideas row 24, refined): the stake-weighting claim above and
 - [Prior art](../project/prior-art.md)
 - [Moral philosophy](../project/moral-philosophy.md)
 - [Body and growth: neural network](../biology/body-and-growth.md#^no-central-brain) (the Giglian network has the same hierarchical shape)
+
+- [Simulation level of detail](simulation-lod.md)

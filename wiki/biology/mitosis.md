@@ -1,8 +1,8 @@
 # Mitosis
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat N transcript, 2026-11-07; Chat P transcript, 2026-11-12; Chat R transcript, 2026-11-15
-> Raw: [Giglos Wiki Source § Mitosis, fusion, dissolution and death](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Mitosis%2C%20fusion%2C%20dissolution%20and%20death); [Chat A transcript](../../raw/chats/2026-09-23-chat-A.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md); [Chat R transcript](../../raw/chats/2026-11-15-chat-R.md)
-> Updated: 2026-11-15
+> Sources: Giglos Wiki Source, 2026-10-29; Chat N transcript, 2026-11-07; Chat P transcript, 2026-11-12; Chat R transcript, 2026-11-15; Chat X "Fusion politics, the hunt for Glasgo and the predictive interpreter", 2026-11-24
+> Raw: [Giglos Wiki Source § Mitosis, fusion, dissolution and death](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Mitosis%2C%20fusion%2C%20dissolution%20and%20death); [Chat A transcript](../../raw/chats/2026-09-23-chat-A.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md); [Chat R transcript](../../raw/chats/2026-11-15-chat-R.md); [Chat X transcript](../../raw/chats/2026-11-24-chat-X.md)
+> Updated: 2026-11-24
 > Kind: draft
 
 ## Overview
@@ -50,6 +50,11 @@ Chat R: [a split costs about what a child does](#^cost); [underfed before the sp
   - Rests on the [Z?] [^post-split-coma](#^post-split-coma).
 - Glasgo was a poor enough split to require nursing: [premise ^nursing](../game/premise-and-protagonist.md#^nursing).
 - Celebration, poor splits and forced splits: [identity doctrines ^celebration](../society/identity-doctrines.md#^celebration).
+
+### Purge versus split (X17–X19)
+
+- A purge, like regrowing an arm, is just something you could sleep off. [Z] (X) ^sleep-off
+  - The resurrection camp's reading of a long coma is on [government ^coma-murder](../society/government-and-founder.md#^coma-murder).
 
 ## Tentative
 

@@ -1,13 +1,15 @@
 # Syncytium and Nuclei
 
-> Sources: Chat P transcript, 2026-11-12; Chat Q (DeepSeek) transcript, 2026-11-12
-> Raw: [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md); [Chat Q transcript](../../raw/chats/2026-11-12-chat-Q.md)
-> Updated: 2026-11-15
+> Sources: Chat P transcript, 2026-11-12; Chat Q (DeepSeek) transcript, 2026-11-12; Chat W (Google AI Mode) "Multigenomicity, nuclear assortment and syncytial speciation", 2026-11-22; Chat X "Fusion politics, the hunt for Glasgo and the predictive interpreter", 2026-11-24
+> Raw: [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md); [Chat Q transcript](../../raw/chats/2026-11-12-chat-Q.md); [Chat W transcript](../../raw/chats/2026-11-22-chat-W.md); [Chat X transcript](../../raw/chats/2026-11-24-chat-X.md)
+> Updated: 2026-11-24
 > Kind: draft
 
 ## Overview
 
 A Giglian is [a syncytium](#^syncytium): one cell with many nuclei, replacing the earlier "cells share one genome" ([body and growth ^core](body-and-growth.md#^core), now outdated). Inside it, Giglians [evolved different genomes specialized for different purposes](#^multi-genome), which [keeps an asexual species evolving](#^selection-vector): each split hands the halves different mixes, so lineages diverge and selection has something to act on. Cheater nuclei are handled by [telling which nuclei are good and part of me, not by enforcing a single genome](#^good-nuclei); how that works is [OPEN] (Claude's three layers below are [C]). A [C+] criterion says [a trimmed piece is a person when it holds a full set of nuclear types plus enough node network](#^person-criterion), which Zach used to explain Glasgo ([premise](../game/premise-and-protagonist.md)).
+
+Chats W and X: the early, high-frequency ratio shifting is a [lineage stage](../world/ecology-and-evolution.md#^lineage-stage), and [multi-genome divergence is what lets the organism speciate](../world/ecology-and-evolution.md#^speciate).
 
 ## Canon
 
@@ -15,6 +17,7 @@ A Giglian is [a syncytium](#^syncytium): one cell with many nuclei, replacing th
   - Zach chose this over Claude's hybrid (P23–P24). DeepSeek first proposed the syncytium (Q11).
 - Giglians are now unicellular; "cells share one genome" is outdated, because the earlier decisions were made on an unclear definition of their biology. [Z] (P)
 - An earlier evolutionary stage, based on something DeepSeek mentioned: many nuclei with multiple genomes, so after a mitose the split distribution of genes could diverge, leading to selection. [Z] (P)
+  - Expanded in chats W and X: see [ecology ^lineage-stage](../world/ecology-and-evolution.md#^lineage-stage) and [^speciate](../world/ecology-and-evolution.md#^speciate).
 - Within the one cell, they evolved different genomes specialized for different purposes in the cell. [Z] (P) ^multi-genome
 - Multiple genomes solve the genetic stagnancy of asexual reproduction: the split lets the genomes diverge as the population gets larger, creating a vector for natural selection. [Z] (P) ^selection-vector
 - Cheater nuclei are handled by something other than allorecognition alone: some way to tell "of these nuclei, which are good/part of me", rather than brutely enforcing a single genome. [Z] (P) ^good-nuclei

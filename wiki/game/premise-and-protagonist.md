@@ -1,8 +1,8 @@
 # Premise and Protagonist
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat N transcript, 2026-11-07; Chat P transcript, 2026-11-12; Chat R transcript, 2026-11-15
-> Raw: [Giglos Wiki Source § Game design: premise, protagonist, paths](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Game%20design%3A%20premise%2C%20protagonist%2C%20paths); [Chat B transcript](../../raw/chats/2026-10-05-chat-B.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md); [Chat R transcript](../../raw/chats/2026-11-15-chat-R.md)
-> Updated: 2026-11-15
+> Sources: Giglos Wiki Source, 2026-10-29; Chat N transcript, 2026-11-07; Chat P transcript, 2026-11-12; Chat R transcript, 2026-11-15; Chat U "Hand-built GOAP agents with bounded search", 2026-11-20; Chat X "Fusion politics, the hunt for Glasgo and the predictive interpreter", 2026-11-24
+> Raw: [Giglos Wiki Source § Game design: premise, protagonist, paths](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Game%20design%3A%20premise%2C%20protagonist%2C%20paths); [Chat B transcript](../../raw/chats/2026-10-05-chat-B.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat P transcript](../../raw/chats/2026-11-12-chat-P.md); [Chat R transcript](../../raw/chats/2026-11-15-chat-R.md); [Chat U transcript](../../raw/chats/2026-11-20-chat-U.md); [Chat X transcript](../../raw/chats/2026-11-24-chat-X.md)
+> Updated: 2026-11-24
 > Kind: draft
 
 ## Overview
@@ -12,6 +12,8 @@ The game is [an RPG where a cast-off half of the Founder lineage works to topple
 Chat N names the protagonist [Glasgo](#^glasgo). [A political feud forced the "founder" tip to mitose into a safe figurehead](#^feud), along [humanity vs fascist resolve](#^axis): [the founder got the memory and experience, Glasgo got the skill but has to learn to use it](#^glasgo-split). Because [the tip had gone unchanged for so long, the split-off part was a full being](#^full-being), and [revolutionaries captured and rehabilitated it](#^rehabilitated).
 
 Chat P explains why Glasgo survived as a person. A [routine purge just creates waste](#^purge-vs-glasgo), but the founder's trim was big enough to be Glasgo, and [the center botched it](#^one-go) out of [mismanagement and incompetence](#^mismanagement): [they couldn't get support to exile the founder](#^no-exile) and elites only knew small purges ([government ^small-purges](../society/government-and-founder.md#^small-purges)). The [C+] personhood criterion is on [syncytium and nuclei](../biology/syncytium-and-nuclei.md#^person-criterion). Exposing the botch is [a path to victory](../society/resistance.md#^botch-exposed), [an opposition party wants Glasgo re-fused](../society/government-and-founder.md#^opposition), and [re-fusion is not a good ending](endings.md#^refusion-bad).
+
+Chats U and X: Glasgo [has good reason to diverge](#^diverge) from the founder, and [would look very similar once grown](#^resemblance). [Glasgo and the founder wake within the same day](#^same-day), by coincidence; [the party can only reason that a second half may exist](#^party-knowledge), and [searches invisibly through informants](#^informants). The history behind the purge is on [government and the Founder](../society/government-and-founder.md).
 
 ## Canon
 
@@ -54,11 +56,29 @@ Chat P explains why Glasgo survived as a person. A [routine purge just creates w
 - Glasgo was certainly a poor enough split to require nursing. [Z] (R) ^nursing
   - Fits the [Z] [^rehabilitated](#^rehabilitated) and the cost of an underfed split: [mitosis ^coma-reserves](../biology/mitosis.md#^coma-reserves).
 
+### Glasgo and the founder (U52, U80)
+
+- Glasgo has good reason to diverge, as the part remaining in the founder is what kept the part that became Glasgo from holding more weight in decisions when the founder was whole. [Z] (U) ^diverge
+- If Glasgo gains the mass and ability the founder had pre-split, they would look very similar. [Z] (U) ^resemblance
+
+### Waking (U76–U78, X23–X29)
+
+- Glasgo wakes at roughly the same time as the founder (within the same day), so the inner few have been expecting them, but the party is unprepared, giving the player time to prepare. [Z] (U) ^same-day
+- The party doesn't know Glasgo will wake at the same time as the founder; that is a coincidence. Uneven-mass splits don't usually have the same coma time, and research on even that is sparse, as uneven splits are illegal. [Z] (U)
+- Glasgo doesn't need to be immediately discovered; the player can do stealth. [Z] (U)
+- The whole response to the truth happens at game start, when they wake. [Z] (X)
+- The state/party doesn't yet know that Glasgo definitely exists or is awake, but knows the founder meets the criteria for a mitose, so it can reason that the other half can exist. It doesn't know they woke at the same time. [Z] (X) ^party-knowledge
+- The party would definitely be searching, just not visibly: informants all over the place relaying what they see. [Z] (X) ^informants
+- They'd start by investigating the people tied to the revolutionary effort, and note any action that seems that way. [Z] (X)
+
 ## Tentative
 
 - The purge of the founder was probably small enough mass relative to the rest of the founder ("insert commentary about elites being vacuous lol") that the elites thought it wouldn't form a person (due to the nuclear types), or at least that it would die of starvation during re-forming. [Z?] (R)
   - Chat P's [C] line below says the purge "couldn't stay small" and took large regions; the two are consistent if "small" is relative to the founder's mass. Noted, not merged.
 - That could be a breach in oversight that allowed the revolutionaries to take the purge waste without suspicion. [Z?] (R)
+
+- The party's best bet is probably to just wait for Glasgo to show up, which works nicely because the player gets to start off slow if they want. [Z?] (X)
+  - Refined by [^informants](#^informants) (X27).
 
 ## Unconfirmed
 
@@ -87,6 +107,22 @@ Chat P explains why Glasgo survived as a person. A [routine purge just creates w
 - Glasgo is a poor split in the reserve sense: too small to survive the coma alone, though it came from the richest being in the city; the revolutionaries' nursing was the outskirts version of neonatal care. [C] (R)
 - If purge waste is handled by low-status disposal workers, that is the revolutionaries' access route: no theft, just someone on the disposal crew. [C] (R)
 
+### From chat U (Claude)
+
+- Strangers start Glasgo's slot 2 from the founder lineage's reputation, the reputation of exactly the part Glasgo was split from. [C] (U)
+- Each half holds what the other would need to understand the purge: the figurehead remembers the dilemma, Glasgo has the drive without the memory of why. [C] (U)
+- Both halves wake to curated stories, the party's for the figurehead and the revolutionaries' for Glasgo, so the player's first beliefs come from one faction's version. [C] (U)
+- Discovery isn't scripted: the party learns of Glasgo only when an observation travels up through speech acts to someone who can connect it. [C] (U)
+- The revolutionaries could read the same-day waking as a sign. [C] (U)
+- Getting stronger costs anonymity; recognition depends on each observer's model of the founder, and disguise could be a trained shape-holding skill. [C] (U)
+
+### From chat X (Claude)
+
+- The figurehead wakes remembering abilities they no longer have, an internal prediction error the party must explain. [C] (X)
+- Glasgo's skill use, and their knowledge, are their signature: an unknown, underfed Giglian with founder-level ability is the strongest evidence the party could be waiting for. [C] (X)
+- Informants are ordinary agents with a reporting goal; a vague briefing returns false positives, a precise one leaks, and reports are beliefs, not facts. [C] (X)
+- The inner few must be unknown to the state, perhaps spies inside the party; feeding an underfed Glasgo leaves a food-supply trail informants could report. [C] (X)
+
 ## Open questions
 
 - Does the leader's half know the protagonist survived (cast aside vs hunted)? [OPEN] (B)
@@ -94,10 +130,17 @@ Chat P explains why Glasgo survived as a person. A [routine purge just creates w
 - Is the monk a witness to the founding massacre, or a cast-off piece of the founder? [OPEN] (C)
 - Who physically handles purge waste? [OPEN] (R)
 
+- Does Glasgo remember being outvoted, or carry the divergence only as a disposition? [OPEN] (U)
+- What is "the story breaking": a sighting, a coma leak, the figurehead's missing skill, or the party's search being noticed? [OPEN] (X)
+- Does the figurehead notice their missing skill straight away, or does the party's stage-management cover it for a while? [OPEN] (X)
+
 ## History
 
 - The protagonist as a diluted lineage tip with memory but little skill, who inherited a big body and never learned circulation. [X] (N)
   - Claude's misreading (N17). Replaced by: the founder got the memory, Glasgo got the skill ([^glasgo-split](#^glasgo-split); Zach, N18).
+
+- The party's search sitting idle until the world supplies evidence (Claude, X26). [X] (X)
+  - Replaced by: active but invisible searching through informants ([^informants](#^informants); Zach, X27). See [rejected-ideas row 61](../meta/rejected-ideas.md).
 
 ## See Also
 

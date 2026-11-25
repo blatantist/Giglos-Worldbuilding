@@ -1,13 +1,13 @@
 # Tensions
 
-> Sources: Giglos Wiki Source, 2026-10-29; Chat L transcript, 2026-11-02; Chat M transcript, 2026-11-04; Chat N transcript, 2026-11-07
-> Raw: [Giglos Wiki Source § Tensions to flag, not resolve](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Tensions%20to%20flag%2C%20not%20resolve); [Chat A transcript](../../raw/chats/2026-09-23-chat-A.md); [Chat B transcript](../../raw/chats/2026-10-05-chat-B.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md)
-> Updated: 2026-11-07
+> Sources: Giglos Wiki Source, 2026-10-29; Chat L transcript, 2026-11-02; Chat M transcript, 2026-11-04; Chat N transcript, 2026-11-07; Chat S "Small LLMs for speech act realization", 2026-11-19; Chat U "Hand-built GOAP agents with bounded search", 2026-11-20; Chat V "Agent communication languages and speech act theory", 2026-11-21
+> Raw: [Giglos Wiki Source § Tensions to flag, not resolve](../../raw/giglos/2026-10-29-giglos-wiki-source.md#Tensions%20to%20flag%2C%20not%20resolve); [Chat A transcript](../../raw/chats/2026-09-23-chat-A.md); [Chat B transcript](../../raw/chats/2026-10-05-chat-B.md); [Chat C transcript](../../raw/chats/2026-10-12-chat-C.md); [Chat D transcript](../../raw/chats/2026-10-19-chat-D.md); [Chat E transcript](../../raw/chats/2026-10-22-chat-E.md); [Chat F transcript](../../raw/chats/2026-10-25-chat-F.md); [Chat L transcript](../../raw/chats/2026-11-02-chat-L.md); [Chat M transcript](../../raw/chats/2026-11-04-chat-M.md); [Chat N transcript](../../raw/chats/2026-11-07-chat-N.md); [Chat S transcript](../../raw/chats/2026-11-19-chat-S.md); [Chat U transcript](../../raw/chats/2026-11-20-chat-U.md); [Chat V transcript](../../raw/chats/2026-11-21-chat-V.md)
+> Updated: 2026-11-24
 > Kind: draft
 
 ## Overview
 
-Registry of contradictions. Recorded, never resolved. Only Zach marks a tension resolved, and says how. Entries T1–T8 are seeded from the source's "Tensions to flag, not resolve" list; T9–T10 come from chat L. T6 was resolved in chat M, T2 in chat N.
+Registry of contradictions. Recorded, never resolved. Only Zach marks a tension resolved, and says how. Entries T1–T8 are seeded from the source's "Tensions to flag, not resolve" list; T9–T10 come from chat L. T6 was resolved in chat M, T2 in chat N. T11 comes from chat V.
 
 ## T1. Protagonist premise vs later Founder lore
 
@@ -39,13 +39,17 @@ Registry of contradictions. Recorded, never resolved. Only Zach marks a tension 
 - Claim A [Z] (C): "NPCs can see it, so they interact with the player as a GOAP agent"
 - Claim B [Z] (C): "NPCs experience things about the player, remember what you tell them, and build a model of you"
 - Related [C] (C): "NPCs should read a modeled view of the player except inside trust or lineage groups"
-- Pages: [player-agent-and-dialogue](../game/player-agent-and-dialogue.md)
+- Related [Z] (V): "agents in my model dont share a blackboard, they predict each other's, following laing's levels" (V8). See T11.
+- Related [Z] (U): "just like any agent-to-agent interaction, they cannot directly see each other's state" (U10)
+- Pages: [player-agent-and-dialogue](../game/player-agent-and-dialogue.md), [goap-architecture](../agents/goap-architecture.md)
 - status: unresolved
 
 ## T5. LLMs in dialogue
 
 - Claim A [Z] (C): "High end: an LLM fed state, character background and a few candidate ideal dialogue-tree scripts."
 - Claim B [Z?] (F): "Wants an LLM-style subword token scheme so foreign or coined words fit as subtoken clusters, but no actual LLM."
+- Related [Z?] (S): "I think a small model would work" for a speech act realizer: "a small, quantized, and/or distilled LLM" (S0). Zach, 2026-11-24 review: the realizer is still up in the air; how neural it will be is undecided.
+- Related [Z?] (U): "the encoding would still probably be neural, like the idea i floated for the realizer" (U2)
 - Pages: [player-agent-and-dialogue](../game/player-agent-and-dialogue.md), [dialogue-interpreter](../agents/dialogue-interpreter.md)
 - status: unresolved
 
@@ -87,6 +91,15 @@ Registry of contradictions. Recorded, never resolved. Only Zach marks a tension 
 - Zach note (2026-11-03 ingest review): unsure of the exact history, but there was definitely manipulation/confidence involved.
 - Related (N): Zach (N24): chat N's founding hierarchy does not resolve T10, which is about whether the founding party was originally composed of people other than the founder; either way the outcome is a city composed of only the founder's lineage [Z] (N24).
 - Pages: [government-and-founder](../society/government-and-founder.md), [history-and-timeline](../world/history-and-timeline.md)
+- status: unresolved
+
+## T11. Shared blackboards vs predicting each other's
+
+- Claim A [Z] (M2): "GOAP-based game AI with inter-agent blackboard sharing that enables emergent cooperative behavior."
+- Claim A2 [Z] (C): "NPC-to-NPC blackboard cooperation stays visible in the world, as in Boeda's multi-agent GOAP paper."
+- Claim B [Z] (V): "agents in my model dont share a blackboard, they predict each other's, following laing's levels. Actual plan intersection is used only for stuff like importance, for performance optimization" (V8)
+- Pages: [goap-architecture](../agents/goap-architecture.md), [player-agent-and-dialogue](../game/player-agent-and-dialogue.md)
+- Related: T4 (NPC access to the player's blackboard).
 - status: unresolved
 
 ## See Also
